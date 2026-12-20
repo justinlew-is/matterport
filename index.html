@@ -1,0 +1,12 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><link rel="icon" href="data:,"><title>Home</title>
+<style>body{background:#171919;color:white;font:18px system-ui;display:grid;place-items:center;height:90vh}</style>
+<p>Opening home tour…</p>
+<script>
+async function openTour(){
+ await navigator.serviceWorker.register('./sw.js')
+ await navigator.serviceWorker.ready
+ if(!navigator.serviceWorker.controller)await new Promise(ok=>navigator.serviceWorker.addEventListener('controllerchange',ok,{once:true}))
+ location.replace('./view/')
+}
+openTour().catch(e=>document.querySelector('p').textContent=e.message)
+</script>

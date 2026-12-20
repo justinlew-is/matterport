@@ -1,0 +1,384 @@
+{
+  "data" : {
+    "model" : {
+      "id" : "HomeTour001",
+      "rooms" : [ {
+        "id" : "i3emtmx7sim7ifqtsc807qtxa",
+        "meshId" : 30,
+        "floor" : {
+          "id" : "pd0i1c4yq9w0y2zsb07ed23sb",
+          "meshId" : 1
+        },
+        "dimensions" : null,
+        "tags" : [ ]
+      }, {
+        "id" : "pksbu53py2kqgiahqc3d44p7d",
+        "meshId" : 32,
+        "floor" : {
+          "id" : "h0ysdfsrzyt6errbx1x8g92wc",
+          "meshId" : 2
+        },
+        "dimensions" : null,
+        "tags" : [ ]
+      }, {
+        "id" : "4zgy5afdb9eadqxq8qmauzh0d",
+        "meshId" : 29,
+        "floor" : {
+          "id" : "pd0i1c4yq9w0y2zsb07ed23sb",
+          "meshId" : 1
+        },
+        "dimensions" : null,
+        "tags" : [ ]
+      }, {
+        "id" : "40zku7irh3zwswpnc4emt870d",
+        "meshId" : 28,
+        "floor" : {
+          "id" : "tsmq1wak12rhgn0mawksxcwcd",
+          "meshId" : 0
+        },
+        "dimensions" : null,
+        "tags" : [ ]
+      }, {
+        "id" : "613htqkzf66zz7hf7n8kzszed",
+        "meshId" : 2,
+        "floor" : {
+          "id" : "tsmq1wak12rhgn0mawksxcwcd",
+          "meshId" : 0
+        },
+        "dimensions" : {
+          "height" : null,
+          "width" : 15.287644386291504,
+          "depth" : 15.282899856567383,
+          "areaFloor" : 240.52980041503906
+        },
+        "tags" : [ "outdoor_other" ]
+      }, {
+        "id" : "cdz3fkt38kae7tapstpt0eaeb",
+        "meshId" : 3,
+        "floor" : {
+          "id" : "tsmq1wak12rhgn0mawksxcwcd",
+          "meshId" : 0
+        },
+        "dimensions" : {
+          "height" : 2.169999837875366,
+          "width" : 6.3214640617370605,
+          "depth" : 10.601885795593262,
+          "areaFloor" : 71.24739837646484
+        },
+        "tags" : [ "utility" ]
+      }, {
+        "id" : "xy2x8mpaaqknp7q2c3nnbw1ma",
+        "meshId" : 4,
+        "floor" : {
+          "id" : "tsmq1wak12rhgn0mawksxcwcd",
+          "meshId" : 0
+        },
+        "dimensions" : {
+          "height" : null,
+          "width" : 10.956863403320312,
+          "depth" : 2.686309576034546,
+          "areaFloor" : 63.53239822387695
+        },
+        "tags" : [ "outdoor_other" ]
+      }, {
+        "id" : "tt6gm2a0463x9wmnx7rn6gugc",
+        "meshId" : 5,
+        "floor" : {
+          "id" : "tsmq1wak12rhgn0mawksxcwcd",
+          "meshId" : 0
+        },
+        "dimensions" : {
+          "height" : 2.129999876022339,
+          "width" : 5.662364959716797,
+          "depth" : 3.3616418838500977,
+          "areaFloor" : 20.126399993896484
+        },
+        "tags" : [ "basement" ]
+      }, {
+        "id" : "h26t7ky77ew74yb0pg8qqf5rd",
+        "meshId" : 6,
+        "floor" : {
+          "id" : "tsmq1wak12rhgn0mawksxcwcd",
+          "meshId" : 0
+        },
+        "dimensions" : {
+          "height" : 2.190000057220459,
+          "width" : 1.9904578924179077,
+          "depth" : 3.2932028770446777,
+          "areaFloor" : 7.336400032043457
+        },
+        "tags" : [ "closet", "unfurnished" ]
+      }, {
+        "id" : "3m54yff1z7crxaywd8if9rb0d",
+        "meshId" : 7,
+        "floor" : {
+          "id" : "pd0i1c4yq9w0y2zsb07ed23sb",
+          "meshId" : 1
+        },
+        "dimensions" : {
+          "height" : null,
+          "width" : 12.5040922164917,
+          "depth" : 1.8288105726242065,
+          "areaFloor" : 103.73870086669922
+        },
+        "tags" : [ "outdoor_other" ]
+      }, {
+        "id" : "2qdmc5i9byxi79ry1pxdkqzea",
+        "meshId" : 8,
+        "floor" : {
+          "id" : "pd0i1c4yq9w0y2zsb07ed23sb",
+          "meshId" : 1
+        },
+        "dimensions" : {
+          "height" : null,
+          "width" : 7.19822883605957,
+          "depth" : 16.058958053588867,
+          "areaFloor" : 228.03500366210938
+        },
+        "tags" : [ "outdoor_other" ]
+      }, {
+        "id" : "a5f9age4zzxewres6iqux2emc",
+        "meshId" : 9,
+        "floor" : {
+          "id" : "pd0i1c4yq9w0y2zsb07ed23sb",
+          "meshId" : 1
+        },
+        "dimensions" : {
+          "height" : null,
+          "width" : 5.2540812492370605,
+          "depth" : 3.3216824531555176,
+          "areaFloor" : 19.470600128173828
+        },
+        "tags" : [ "kitchen" ]
+      }, {
+        "id" : "19ab05tns5h6y4qm42esqqpea",
+        "meshId" : 10,
+        "floor" : {
+          "id" : "pd0i1c4yq9w0y2zsb07ed23sb",
+          "meshId" : 1
+        },
+        "dimensions" : {
+          "height" : 2.4800000190734863,
+          "width" : 5.959367752075195,
+          "depth" : 4.5601606369018555,
+          "areaFloor" : 28.76409912109375
+        },
+        "tags" : [ "living", "unfurnished" ]
+      }, {
+        "id" : "m8npxsuk79xy21dd09x9wtped",
+        "meshId" : 11,
+        "floor" : {
+          "id" : "pd0i1c4yq9w0y2zsb07ed23sb",
+          "meshId" : 1
+        },
+        "dimensions" : {
+          "height" : 2.509999990463257,
+          "width" : 5.776523113250732,
+          "depth" : 3.0883944034576416,
+          "areaFloor" : 18.02519989013672
+        },
+        "tags" : [ "living", "unfurnished" ]
+      }, {
+        "id" : "b4qtykzcazp4iumkamm7y7h2b",
+        "meshId" : 12,
+        "floor" : {
+          "id" : "pd0i1c4yq9w0y2zsb07ed23sb",
+          "meshId" : 1
+        },
+        "dimensions" : {
+          "height" : 2.5,
+          "width" : 3.3017923831939697,
+          "depth" : 3.8671417236328125,
+          "areaFloor" : 12.583000183105469
+        },
+        "tags" : [ "bedroom", "unfurnished" ]
+      }, {
+        "id" : "ediidma5zg15dufx3n0qyq21a",
+        "meshId" : 13,
+        "floor" : {
+          "id" : "pd0i1c4yq9w0y2zsb07ed23sb",
+          "meshId" : 1
+        },
+        "dimensions" : {
+          "height" : 2.509999990463257,
+          "width" : 3.2921407222747803,
+          "depth" : 3.64021897315979,
+          "areaFloor" : 12.406399726867676
+        },
+        "tags" : [ "bedroom", "unfurnished" ]
+      }, {
+        "id" : "wbpb7dkfuwnikd1kq2a9hz70a",
+        "meshId" : 14,
+        "floor" : {
+          "id" : "pd0i1c4yq9w0y2zsb07ed23sb",
+          "meshId" : 1
+        },
+        "dimensions" : {
+          "height" : 2.509999990463257,
+          "width" : 0.7590828537940979,
+          "depth" : 1.1380834579467773,
+          "areaFloor" : 5.120100021362305
+        },
+        "tags" : [ "hallway", "unfurnished" ]
+      }, {
+        "id" : "n81qfe51azs8iexnbqwspye6c",
+        "meshId" : 15,
+        "floor" : {
+          "id" : "pd0i1c4yq9w0y2zsb07ed23sb",
+          "meshId" : 1
+        },
+        "dimensions" : {
+          "height" : null,
+          "width" : 1.8816721439361572,
+          "depth" : 2.0318446159362793,
+          "areaFloor" : 4.590199947357178
+        },
+        "tags" : [ "hallway", "unfurnished" ]
+      }, {
+        "id" : "kuc0fpmsgqxff63egrxrycfud",
+        "meshId" : 16,
+        "floor" : {
+          "id" : "pd0i1c4yq9w0y2zsb07ed23sb",
+          "meshId" : 1
+        },
+        "dimensions" : {
+          "height" : null,
+          "width" : 1.766466736793518,
+          "depth" : 1.605062484741211,
+          "areaFloor" : 3.7541000843048096
+        },
+        "tags" : [ "bathroom" ]
+      }, {
+        "id" : "3ygfq6yfyyw3hi9x7u5rm2iqa",
+        "meshId" : 17,
+        "floor" : {
+          "id" : "pd0i1c4yq9w0y2zsb07ed23sb",
+          "meshId" : 1
+        },
+        "dimensions" : {
+          "height" : null,
+          "width" : 0.9813455939292908,
+          "depth" : 1.9830461740493774,
+          "areaFloor" : 3.9848999977111816
+        },
+        "tags" : [ "entrance" ]
+      }, {
+        "id" : "b2kez6wsw32fm2x3ui593u3hc",
+        "meshId" : 18,
+        "floor" : {
+          "id" : "pd0i1c4yq9w0y2zsb07ed23sb",
+          "meshId" : 1
+        },
+        "dimensions" : {
+          "height" : null,
+          "width" : 3.0753166675567627,
+          "depth" : 0.7144622802734375,
+          "areaFloor" : 2.3814001083374023
+        },
+        "tags" : [ "staircase", "unfurnished" ]
+      }, {
+        "id" : "peina19mpqedsku6a3huu38md",
+        "meshId" : 19,
+        "floor" : {
+          "id" : "pd0i1c4yq9w0y2zsb07ed23sb",
+          "meshId" : 1
+        },
+        "dimensions" : {
+          "height" : null,
+          "width" : 0.7850577235221863,
+          "depth" : 0.7429884076118469,
+          "areaFloor" : 2.9198999404907227
+        },
+        "tags" : [ "staircase" ]
+      }, {
+        "id" : "n2yqr30509t7i8whfdf2htwic",
+        "meshId" : 20,
+        "floor" : {
+          "id" : "h0ysdfsrzyt6errbx1x8g92wc",
+          "meshId" : 2
+        },
+        "dimensions" : null,
+        "tags" : [ ]
+      }, {
+        "id" : "q5n62dpd3mrc1exy2hr84132b",
+        "meshId" : 21,
+        "floor" : {
+          "id" : "h0ysdfsrzyt6errbx1x8g92wc",
+          "meshId" : 2
+        },
+        "dimensions" : null,
+        "tags" : [ ]
+      }, {
+        "id" : "4mpd3yxnm0wrnpak1ibnr29wc",
+        "meshId" : 22,
+        "floor" : {
+          "id" : "h0ysdfsrzyt6errbx1x8g92wc",
+          "meshId" : 2
+        },
+        "dimensions" : {
+          "height" : null,
+          "width" : 5.480814456939697,
+          "depth" : 4.076341152191162,
+          "areaFloor" : 20.86720085144043
+        },
+        "tags" : [ "bedroom", "unfurnished" ]
+      }, {
+        "id" : "pcez6b4tqeep953kmm04hme9c",
+        "meshId" : 23,
+        "floor" : {
+          "id" : "h0ysdfsrzyt6errbx1x8g92wc",
+          "meshId" : 2
+        },
+        "dimensions" : {
+          "height" : null,
+          "width" : 4.686522960662842,
+          "depth" : 2.5361406803131104,
+          "areaFloor" : 14.518199920654297
+        },
+        "tags" : [ "bedroom", "unfurnished" ]
+      }, {
+        "id" : "tyz3uyd99x00wa88mxhmugrxa",
+        "meshId" : 24,
+        "floor" : {
+          "id" : "h0ysdfsrzyt6errbx1x8g92wc",
+          "meshId" : 2
+        },
+        "dimensions" : {
+          "height" : null,
+          "width" : 2.9353678226470947,
+          "depth" : 3.306602716445923,
+          "areaFloor" : 12.073699951171875
+        },
+        "tags" : [ "hallway", "unfurnished" ]
+      }, {
+        "id" : "bmpu8rc0bpgc1bruwia8kktzd",
+        "meshId" : 25,
+        "floor" : {
+          "id" : "h0ysdfsrzyt6errbx1x8g92wc",
+          "meshId" : 2
+        },
+        "dimensions" : {
+          "height" : null,
+          "width" : 3.393542528152466,
+          "depth" : 3.0092291831970215,
+          "areaFloor" : 9.935099601745605
+        },
+        "tags" : [ "bathroom" ]
+      }, {
+        "id" : "f97s719x9ctqkce19r6s01b5a",
+        "meshId" : 26,
+        "floor" : {
+          "id" : "h0ysdfsrzyt6errbx1x8g92wc",
+          "meshId" : 2
+        },
+        "dimensions" : {
+          "height" : null,
+          "width" : 1.7229583263397217,
+          "depth" : 0.7029568552970886,
+          "areaFloor" : 1.4829000234603882
+        },
+        "tags" : [ "closet", "unfurnished" ]
+      } ]
+    }
+  }
+}

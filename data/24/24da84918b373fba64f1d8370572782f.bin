@@ -1,0 +1,95 @@
+{
+  "data" : {
+    "model" : {
+      "id" : "HomeTour001",
+      "mattertags" : [ ],
+      "orderedLists" : [ ],
+      "labels" : [ ],
+      "measurementPaths" : [ ],
+      "activeHighlightReel" : null,
+      "image" : {
+        "id" : "KYRRXbKPp97",
+        "label" : "05.27.2026_09.25.59",
+        "classification" : null,
+        "category" : "snapshot",
+        "height" : 1707,
+        "width" : 3034,
+        "created" : "2026-05-27T16:26:00Z",
+        "modified" : "2026-05-27T16:26:00Z",
+        "status" : "available",
+        "filename" : "05272026_092559.jpg",
+        "format" : "image",
+        "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/KYRRXbKPp97/05.27.2026_09.25.59.jpg?t=2-968015aef093ec7ce14608a6692ef6871088ecf3-1784700619-1",
+        "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+        "type" : "photo2D",
+        "origin" : "user",
+        "validUntil":"2099-01-01T06:10:19Z",
+        "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/KYRRXbKPp97/05.27.2026_09.25.59.jpg?t=2-968015aef093ec7ce14608a6692ef6871088ecf3-1784700619-1&width=200&height=140&fit=crop&disable=upscale",
+        "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/KYRRXbKPp97/05.27.2026_09.25.59.jpg?t=2-968015aef093ec7ce14608a6692ef6871088ecf3-1784700619-1&width=1920&height=1080&fit=crop&disable=upscale",
+        "snapshotLocation" : {
+          "viewMode" : "panorama",
+          "position" : {
+            "x" : -13.26894760131836,
+            "y" : 0.5194262266159058,
+            "z" : 0.3433523178100586
+          },
+          "rotation" : {
+            "x" : -0.4577596681416079,
+            "y" : 0.5039387685830997,
+            "z" : -0.5421748143358892,
+            "w" : 0.4924919029011133
+          },
+          "zoom" : 1.0,
+          "floorVisibility" : [ {
+            "id" : "pd0i1c4yq9w0y2zsb07ed23sb",
+            "meshId" : 1,
+            "sequence" : 1
+          } ],
+          "anchor" : {
+            "id" : "merb17gynw8mi441d2kf4uwpb",
+            "pano" : {
+              "id" : "merb17gynw8mi441d2kf4uwpb",
+              "placement" : "auto"
+            }
+          }
+        }
+      }
+    },
+    "view" : {
+      "layers" : [ {
+        "layer" : {
+          "id" : "gmen1079yy90y1ysrnnyn3nmb",
+          "created" : "2026-05-27T08:06:43Z",
+          "modified" : "2026-05-27T11:12:48Z",
+          "type" : "matterport.user.data",
+          "name" : "matterport.user.data",
+          "label" : ""
+        },
+        "position" : 0,
+        "visible" : true
+      }, {
+        "layer" : {
+          "id" : "fx819dytkqbe39kmykbyht3bc",
+          "created" : "2026-05-27T11:12:49Z",
+          "modified" : "2026-05-27T11:12:49Z",
+          "type" : "matterport.overlay.camera_removal.assets.common",
+          "name" : "matterport.overlay.camera_removal.assets.common",
+          "label" : ""
+        },
+        "position" : 1,
+        "visible" : true
+      }, {
+        "layer" : {
+          "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa",
+          "created" : "2026-05-27T08:06:43Z",
+          "modified" : "2026-06-11T17:02:48Z",
+          "type" : "matterport.base",
+          "name" : null,
+          "label" : ""
+        },
+        "position" : 2,
+        "visible" : true
+      } ]
+    }
+  }
+}

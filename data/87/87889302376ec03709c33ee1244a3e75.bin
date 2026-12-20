@@ -1,0 +1,5141 @@
+{
+  "data" : {
+    "model" : {
+      "floors" : [ {
+        "id" : "tsmq1wak12rhgn0mawksxcwcd",
+        "layer" : {
+          "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "edges" : [ {
+          "id" : "mt584cp1x32h1aggi8sw2h8cb",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "zd20tc77sziebixmacyk5kamd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 1.0326959232328905,
+              "y" : 2.0560069853286724
+            }
+          }, {
+            "id" : "gpx1qbk4ri19c8ipn82tfqpea",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 1.0375023346361234,
+              "y" : 5.5129674341245964
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.1,
+          "openings" : [ ]
+        }, {
+          "id" : "6itw15btahd508m5i58gsm68b",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "pizcxfir2ppgex78h5dcmepec",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.1936346288061217,
+              "y" : -2.1383303247882575
+            }
+          }, {
+            "id" : "h810r8n4pq6qg9yfxpqq7a9ma",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.900966770025461,
+              "y" : -2.139345124003279
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.13,
+          "openings" : [ ]
+        }, {
+          "id" : "qkmu39wir4mddi562dzf3iw7b",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "euygt6u02u5eup8qk374k37ud",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -2.646757301967584,
+              "y" : -0.5211290568486125
+            }
+          }, {
+            "id" : "wfk8hfkftart0yn50af2enwmb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -1.3351948539527498,
+              "y" : -0.5229642743196308
+            }
+          } ],
+          "centerLineBias" : 0.58,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "rbrtwp0d56yx0hgz2saw0ykqb",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "9ehgh1s03w5czpnts731naswb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -1.1113625088901196,
+              "y" : 5.5159517893797565
+            }
+          }, {
+            "id" : "gpx1qbk4ri19c8ipn82tfqpea",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 1.0375023346361234,
+              "y" : 5.5129674341245964
+            }
+          } ],
+          "centerLineBias" : 0.6,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "2uhma4qk0rm20hr7new9htf0d",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "2eb0xehxk5927t9x1ag1h78yc",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 7.518490377713246,
+              "y" : 5.503928278758165
+            }
+          }, {
+            "id" : "gpx1qbk4ri19c8ipn82tfqpea",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 1.0375023346361234,
+              "y" : 5.5129674341245964
+            }
+          } ],
+          "centerLineBias" : 0.4,
+          "thickness" : 0.16,
+          "openings" : [ {
+            "id" : "03mc07uscnt1is3e2wk8x0y3c",
+            "width" : 0.9910800562748598,
+            "relativeCenter" : 0.8801495165385855,
+            "type" : "doorway",
+            "height" : 1.1560620069503784,
+            "lowerElevation" : -1.2617499828338623,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          }, {
+            "id" : "zcazg0x87zpfeb8f73bx0eeab",
+            "width" : 0.6909072952342632,
+            "relativeCenter" : 0.28955246289342895,
+            "type" : "doorway",
+            "height" : 1.84083953499794,
+            "lowerElevation" : -2.1344645619392395,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "9bdt0xqsuab146cdqqq3k190a",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "knq3ti3isky5fsp1ryczpq0sa",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -1.11616314589162,
+              "y" : 2.0589929270100904
+            }
+          }, {
+            "id" : "ixdymaggye09q6rh49a9suwxc",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -1.3315859731314679,
+              "y" : 2.0592975824785804
+            }
+          } ],
+          "centerLineBias" : 0.37,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "cmx5nw97cxtb6c387mac32eqd",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "z8p9dswku7dpqeppe1yztnncc",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.8990533922037702,
+              "y" : -3.4740871772245923
+            }
+          }, {
+            "id" : "h810r8n4pq6qg9yfxpqq7a9ma",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.900966770025461,
+              "y" : -2.139345124003279
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.13,
+          "openings" : [ ]
+        }, {
+          "id" : "pc9kwp8rwqahpae00ybg15uha",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "fkbdy04hmqibcpdiu21q80q1a",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -2.648389892017202,
+              "y" : -1.687920995861762
+            }
+          }, {
+            "id" : "34z0tu5f4wq0akx6gk63b5tia",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -2.653333337095743,
+              "y" : -5.224365917307102
+            }
+          } ],
+          "centerLineBias" : 0.4,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "qwfu78hiy7xpixspqytzycksb",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "x7c9p47e46brmpm75qh6sa3xa",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.1891699250736516,
+              "y" : -5.232531635172214
+            }
+          }, {
+            "id" : "34z0tu5f4wq0akx6gk63b5tia",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -2.653333337095743,
+              "y" : -5.224365917307102
+            }
+          } ],
+          "centerLineBias" : 0.6,
+          "thickness" : 0.16,
+          "openings" : [ {
+            "id" : "qc9cuhzb1r1y0txr81gehqxdb",
+            "width" : 1.174698954775095,
+            "relativeCenter" : 0.5047169481491323,
+            "type" : "doorway",
+            "height" : 0.6966169849038124,
+            "lowerElevation" : -0.8319999873638153,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "fx25tyukcgsgsqqrnxsdm78db",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "x7c9p47e46brmpm75qh6sa3xa",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.1891699250736516,
+              "y" : -5.232531635172214
+            }
+          }, {
+            "id" : "a7tiwg5a67rzmrtshiz97t50d",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.1916794639170574,
+              "y" : -3.4730779889144876
+            }
+          } ],
+          "centerLineBias" : 0.5800000000000001,
+          "thickness" : 0.09,
+          "openings" : [ ]
+        }, {
+          "id" : "g5bxnt73t1q3736qwrya4h2nb",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "x7c9p47e46brmpm75qh6sa3xa",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.1891699250736516,
+              "y" : -5.232531635172214
+            }
+          }, {
+            "id" : "nz73ftx6nkcr734p2pyz7m4na",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 7.5034850268295985,
+              "y" : -5.238558270708851
+            }
+          } ],
+          "centerLineBias" : 0.4,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "fe48w5une99nh8xrk5ziqrhbb",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "z8p9dswku7dpqeppe1yztnncc",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.8990533922037702,
+              "y" : -3.4740871772245923
+            }
+          }, {
+            "id" : "a7tiwg5a67rzmrtshiz97t50d",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.1916794639170574,
+              "y" : -3.4730779889144876
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.13,
+          "openings" : [ ]
+        }, {
+          "id" : "np8qn8cacawgkgxh5a8t4pwtd",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "nz73ftx6nkcr734p2pyz7m4na",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 7.5034850268295985,
+              "y" : -5.238558270708851
+            }
+          }, {
+            "id" : "2eb0xehxk5927t9x1ag1h78yc",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 7.518490377713246,
+              "y" : 5.503928278758165
+            }
+          } ],
+          "centerLineBias" : 0.4,
+          "thickness" : 0.16,
+          "openings" : [ {
+            "id" : "4zcxqb9c4ab71hy6sh81u70fc",
+            "width" : 0.8819588069642714,
+            "relativeCenter" : 0.8356933100003872,
+            "type" : "doorway",
+            "height" : 1.040624976158142,
+            "lowerElevation" : -1.1576249599456787,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "tyfdzzfq2m1cg97dbp3i726fb",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "fkbdy04hmqibcpdiu21q80q1a",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -2.648389892017202,
+              "y" : -1.687920995861762
+            }
+          }, {
+            "id" : "yc4dwfknmitfpsgh5ri3e49sc",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.1942583288468502,
+              "y" : -1.6961056281400022
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.12,
+          "openings" : [ {
+            "id" : "8udx0aqq55ey2t0bbipqr7ppc",
+            "width" : 0.7702185175087083,
+            "relativeCenter" : 0.6354649530551868,
+            "type" : "doorway",
+            "height" : 1.8687118291854858,
+            "lowerElevation" : -2.21769380569458,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "yptew4p0738rirnubi7apgypc",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "wfk8hfkftart0yn50af2enwmb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -1.3351948539527498,
+              "y" : -0.5229642743196308
+            }
+          }, {
+            "id" : "ixdymaggye09q6rh49a9suwxc",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -1.3315859731314679,
+              "y" : 2.0592975824785804
+            }
+          } ],
+          "centerLineBias" : 0.61,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "n8hgrag7c1tyg8wddbqwnfq2a",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "zd20tc77sziebixmacyk5kamd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 1.0326959232328905,
+              "y" : 2.0560069853286724
+            }
+          }, {
+            "id" : "knq3ti3isky5fsp1ryczpq0sa",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -1.11616314589162,
+              "y" : 2.0589929270100904
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.12,
+          "openings" : [ {
+            "id" : "0d7qc96bnctiq0wbyiaez932c",
+            "width" : 1.578983677184772,
+            "relativeCenter" : 0.39066823864051714,
+            "type" : "doorway",
+            "height" : 1.9704184532165527,
+            "lowerElevation" : -2.257653594017029,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "r8meatu84k16icw4ph0t69m5a",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "pizcxfir2ppgex78h5dcmepec",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.1936346288061217,
+              "y" : -2.1383303247882575
+            }
+          }, {
+            "id" : "a7tiwg5a67rzmrtshiz97t50d",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.1916794639170574,
+              "y" : -3.4730779889144876
+            }
+          } ],
+          "centerLineBias" : 0.42000000000000004,
+          "thickness" : 0.09,
+          "openings" : [ ]
+        }, {
+          "id" : "88h0c63f7r2nard4rzukrwg8b",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "yc4dwfknmitfpsgh5ri3e49sc",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.1942583288468502,
+              "y" : -1.6961056281400022
+            }
+          }, {
+            "id" : "pizcxfir2ppgex78h5dcmepec",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.1936346288061217,
+              "y" : -2.1383303247882575
+            }
+          } ],
+          "centerLineBias" : 0.42,
+          "thickness" : 0.09,
+          "openings" : [ ]
+        }, {
+          "id" : "a1upm1bn0meti0epwzc01xwmb",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "9ehgh1s03w5czpnts731naswb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -1.1113625088901196,
+              "y" : 5.5159517893797565
+            }
+          }, {
+            "id" : "knq3ti3isky5fsp1ryczpq0sa",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -1.11616314589162,
+              "y" : 2.0589929270100904
+            }
+          } ],
+          "centerLineBias" : 0.4,
+          "thickness" : 0.16,
+          "openings" : [ {
+            "id" : "220qf3ahr4fusypipdk7i8prb",
+            "width" : 0.7800017215619541,
+            "relativeCenter" : 0.5458191227968339,
+            "type" : "doorway",
+            "height" : 0.6919999867677689,
+            "lowerElevation" : -0.9379999935626984,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "c1z2sn3k9xg5h47gck80027ya",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "2d72br3u9d4w0h2e2gw1yqb7c",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 2.4715876391586744,
+              "y" : 0.39214511395037005
+            }
+          }, {
+            "id" : "ny3kinkfdnky0m270bryf3tkb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 0.6727607346017167,
+              "y" : 0.39466120232692764
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.13,
+          "openings" : [ ]
+        }, {
+          "id" : "1hgy74n1qm41csg0qym5efnpb",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "4s17irat4rwn8qzmx82989zma",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -0.7011100883248351,
+              "y" : 1.8762693184772106
+            }
+          }, {
+            "id" : "sswcsfusc6p28ekeb1zn0ze8c",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -0.7023126773693601,
+              "y" : 1.061962866273355
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.12,
+          "openings" : [ ]
+        }, {
+          "id" : "9sqsf119463yutfnyznn1hs6c",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "fkbdy04hmqibcpdiu21q80q1a",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -2.648389892017202,
+              "y" : -1.687920995861762
+            }
+          }, {
+            "id" : "euygt6u02u5eup8qk374k37ud",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -2.646757301967584,
+              "y" : -0.5211290568486125
+            }
+          } ],
+          "centerLineBias" : 0.6,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        } ]
+      }, {
+        "id" : "pd0i1c4yq9w0y2zsb07ed23sb",
+        "layer" : {
+          "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "edges" : [ {
+          "id" : "aiaw1gse5u4ukufy91ektrmrb",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "7kzrffccb0d5mnfirm8qbzk1b",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 0.798335529938362,
+              "y" : 1.6990485255897594
+            }
+          }, {
+            "id" : "1bi8h1k5a8f8perp52d0n6mbc",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 0.7965065107292535,
+              "y" : 0.39457333597344985
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.13,
+          "openings" : [ {
+            "id" : "bk5qrm28n78gurqrs9t5w1w4c",
+            "width" : 0.7458908767297526,
+            "relativeCenter" : 0.40206676833747546,
+            "type" : "doorway",
+            "height" : 2.0151684284210205,
+            "lowerElevation" : 0.16149258613586426,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "d22frbyxmh3fp3b9b4umgawma",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "356dnx0p176iy1dew9bq7hdmc",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -1.763608304099536,
+              "y" : 1.7025527736640507
+            }
+          }, {
+            "id" : "pxh5une6wmaktdfpp254d2xsb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -1.7623089802688163,
+              "y" : 2.646272408291508
+            }
+          } ],
+          "centerLineBias" : 0.4,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "ntiynxznt7zc0br63ewtwyfqa",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "9xth86kkskcm51zg75mgemchd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.401295726270188,
+              "y" : -5.232796557189179
+            }
+          }, {
+            "id" : "c85dx0tt0aqtnairc0xsuqzda",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.4036280156354297,
+              "y" : -3.5789920216346345
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.13,
+          "openings" : [ {
+            "id" : "5w9c81t1frskfpx8ck8k4ke5c",
+            "width" : 0.7693509912441542,
+            "relativeCenter" : 0.48852955491596917,
+            "type" : "doorway",
+            "height" : 2.0434263944625854,
+            "lowerElevation" : 0.16677343845367432,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "3tu408tqgygs5rn9yaagdkgkd",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "hxyz34zb1khf1m5wfzw7dy38a",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.0635297826986285,
+              "y" : -2.000217134171957
+            }
+          }, {
+            "id" : "c3cd2qgspt3490td5t1h9b6pb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.065610043234139,
+              "y" : -0.5207131211844134
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.13,
+          "openings" : [ ]
+        }, {
+          "id" : "4ii6xsa34ps1kzuebctw0ia3c",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "iu45a4enbu1rq0p0asmkz1c8d",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -1.2585034062801557,
+              "y" : -0.5130161041093257
+            }
+          }, {
+            "id" : "spwhf82pmag4ze89fgdx48tzd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -2.432448460310069,
+              "y" : -0.5113147263622084
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.13,
+          "openings" : [ ]
+        }, {
+          "id" : "9tsf4myeifu8chi0xhn4kt3db",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "5hiif4by7n4eygbffgpbse6zd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.070518057215403,
+              "y" : 3.004490609276439
+            }
+          }, {
+            "id" : "6e4aespr084zy04i7k6d0hxgc",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.06844418788783,
+              "y" : 1.4872923845823296
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.12,
+          "openings" : [ {
+            "id" : "qp3pdhynm2hzaw9r8nb5t246b",
+            "width" : 0.7208952103041271,
+            "relativeCenter" : 0.5499208882235651,
+            "type" : "doorway",
+            "height" : 2.0188701152801514,
+            "lowerElevation" : 0.15479183197021484,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "fkds9bdef2a7cmx33mu49chzd",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "5hiif4by7n4eygbffgpbse6zd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.070518057215403,
+              "y" : 3.004490609276439
+            }
+          }, {
+            "id" : "7exw59488aaqiz70m0rhhrksc",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.12820497203356,
+              "y" : 3.005796486004558
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.13,
+          "openings" : [ {
+            "id" : "71wti4za3dzhws5d37p5znh3b",
+            "width" : 0.7415394499219803,
+            "relativeCenter" : 0.5375525427387817,
+            "type" : "doorway",
+            "height" : 2.0264934301376343,
+            "lowerElevation" : 0.15884697437286377,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "n3ucwtpgipfd63qard00ppdzc",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "7kzrffccb0d5mnfirm8qbzk1b",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 0.798335529938362,
+              "y" : 1.6990485255897594
+            }
+          }, {
+            "id" : "7gzz8zq4ait8gyix75u55xq2b",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 2.0813402396828935,
+              "y" : 1.6973201711594177
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.11,
+          "openings" : [ {
+            "id" : "e1kpd6g6sbuf7n3dgahuzgtxd",
+            "width" : 0.6721470904498122,
+            "relativeCenter" : 0.5288534090537507,
+            "type" : "doorway",
+            "height" : 2.0439999103546143,
+            "lowerElevation" : 0.156000018119812,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "uu4d16d9hghhhap3ka5tcyw0b",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "7k5hpdas6rcp6nixp3w32mbxa",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 0.7951982358100719,
+              "y" : -0.5160209376142789
+            }
+          }, {
+            "id" : "iu45a4enbu1rq0p0asmkz1c8d",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -1.2585034062801557,
+              "y" : -0.5130161041093257
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.13,
+          "openings" : [ {
+            "id" : "a8xwm8ery2wtu6u5tuwzs09dc",
+            "width" : 0.8936700514923168,
+            "relativeCenter" : 0.5598153703028499,
+            "type" : "doorway",
+            "height" : 2.027336746454239,
+            "lowerElevation" : 0.1641632318496704,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "z39cw0p855drtca96d6mfrkeb",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "7k5hpdas6rcp6nixp3w32mbxa",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 0.7951982358100719,
+              "y" : -0.5160209376142789
+            }
+          }, {
+            "id" : "4btpfhe278xt01t7a20yws9ub",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.4079543885472368,
+              "y" : -0.5197827615699899
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.13,
+          "openings" : [ ]
+        }, {
+          "id" : "3b3zr4wbznzkc7gf5pk47nxwc",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "1e9bsk9a10erqg6st32afmagd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 7.854018917409097,
+              "y" : 2.0517840435092327
+            }
+          }, {
+            "id" : "s3anhnxh32h6s1kmmpc5feswa",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 9.368097324164328,
+              "y" : 2.0496487892947886
+            }
+          } ],
+          "centerLineBias" : 0.6,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "63u0qfgf2czunmk8fiyzmuzsa",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "yqgy0t689cn2dess1hk8d916d",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -2.4279888912779986,
+              "y" : 2.647218439770179
+            }
+          }, {
+            "id" : "spwhf82pmag4ze89fgdx48tzd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -2.432448460310069,
+              "y" : -0.5113147263622084
+            }
+          } ],
+          "centerLineBias" : 0.4,
+          "thickness" : 0.16,
+          "openings" : [ {
+            "id" : "a8zgz3hmyms6irphiw9ez2w8c",
+            "width" : 1.15217662498271,
+            "relativeCenter" : 0.6369691122337364,
+            "type" : "doorway",
+            "height" : 1.9524073004722595,
+            "lowerElevation" : 0.041400790214538574,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "9u8ubhw3pf9w9gkku69ua87bb",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "atm45enuii4i227whw0g7w7ta",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 9.357839549872056,
+              "y" : -5.24120516445815
+            }
+          }, {
+            "id" : "244z056usg34dwhpe9fq7s4rd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 9.362401948264074,
+              "y" : -2.007655398321713
+            }
+          } ],
+          "centerLineBias" : 0.4,
+          "thickness" : 0.16,
+          "openings" : [ {
+            "id" : "hznk9s0gg8rmbwcu8xfk1tfzb",
+            "width" : 1.5945337856201336,
+            "relativeCenter" : 0.4876953408906767,
+            "type" : "doorway",
+            "height" : 0.9860000256448984,
+            "lowerElevation" : 1.2179999351501465,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "bwe4s680iqifc0ut6297p38gb",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "723xci7h7xurqdef6q3mi8nnd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.126351170845215,
+              "y" : 1.6958593146795546
+            }
+          }, {
+            "id" : "7gzz8zq4ait8gyix75u55xq2b",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 2.0813402396828935,
+              "y" : 1.6973201711594177
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.11,
+          "openings" : [ {
+            "id" : "n5gz8ekbg7zrx35yaeasxrp8a",
+            "width" : 0.8012449294543609,
+            "relativeCenter" : 0.44556556749661314,
+            "type" : "doorway",
+            "height" : 2.260499954223633,
+            "lowerElevation" : 0.14200007915496826,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "em17yz7mcystukqf0tbh251tc",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "m65firgba8mz0mykfkwu7mggb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.066955176963598,
+              "y" : 0.3899835740037155
+            }
+          }, {
+            "id" : "c3cd2qgspt3490td5t1h9b6pb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.065610043234139,
+              "y" : -0.5207131211844134
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.13,
+          "openings" : [ {
+            "id" : "mktinskds65zs2i21qck5ygbd",
+            "width" : 0.7203239947561715,
+            "relativeCenter" : 0.5039468707865167,
+            "type" : "doorway",
+            "height" : 2.0139727890491486,
+            "lowerElevation" : 0.14626482129096985,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "h43qzch46mmm987sq0qciia6c",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "5n9qgfzzwy53km59a1m610h1c",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -1.3611612100164063,
+              "y" : 5.516407433711553
+            }
+          }, {
+            "id" : "dr9ecwy894h8ex8h4eqmhig1c",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 2.086673936310647,
+              "y" : 5.511629591320979
+            }
+          } ],
+          "centerLineBias" : 0.6,
+          "thickness" : 0.16,
+          "openings" : [ {
+            "id" : "s775c2wp9a8400f8945nw79kb",
+            "width" : 0.9175131175802173,
+            "relativeCenter" : 0.546566939908524,
+            "type" : "doorway",
+            "height" : 0.6399999968707561,
+            "lowerElevation" : 1.6654999740421772,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "mwne0k9rh369x4b1bi9r5yp1b",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "pxh5une6wmaktdfpp254d2xsb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -1.7623089802688163,
+              "y" : 2.646272408291508
+            }
+          }, {
+            "id" : "yqgy0t689cn2dess1hk8d916d",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -2.4279888912779986,
+              "y" : 2.647218439770179
+            }
+          } ],
+          "centerLineBias" : 0.4,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "umi90qpf0hskek471e4nk9huc",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "4ka3s5g0s4hssr80xhf80cand",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.073972383031738,
+              "y" : 5.508886642588126
+            }
+          }, {
+            "id" : "hp0dh3k80rgy6ebxcbsr3d1rb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 7.519120678988137,
+              "y" : 5.504122554842776
+            }
+          } ],
+          "centerLineBias" : 0.6,
+          "thickness" : 0.16,
+          "openings" : [ {
+            "id" : "6rxc1hpqmw23i1057qsci4wkc",
+            "width" : 0.9865173307552397,
+            "relativeCenter" : 0.422835420881273,
+            "type" : "doorway",
+            "height" : 0.7949999868869781,
+            "lowerElevation" : 1.573999971151352,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "uw2xa14hwepp9ry1ta9rki1eb",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "5bwe98i8gzeku750fn170pgma",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 2.084267691640687,
+              "y" : 3.7873623820374247
+            }
+          }, {
+            "id" : "7gzz8zq4ait8gyix75u55xq2b",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 2.0813402396828935,
+              "y" : 1.6973201711594177
+            }
+          } ],
+          "centerLineBias" : 0.6,
+          "thickness" : 0.17,
+          "openings" : [ {
+            "id" : "27byz17w7rix125fb7426c7cd",
+            "width" : 0.9334129857271627,
+            "relativeCenter" : 0.39179824661341034,
+            "type" : "doorway",
+            "height" : 2.16874597966671,
+            "lowerElevation" : 0.17799998819828033,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "wcb2t3isr622agxbbmakugd1a",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "y06tdct7f7dkkhmwuq8y5ncka",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 6.928195804012616,
+              "y" : 1.483307548312421
+            }
+          }, {
+            "id" : "iki589yw64e5wd243yrqq8egb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 6.92967491812425,
+              "y" : 2.5427246037506666
+            }
+          } ],
+          "centerLineBias" : 0.4,
+          "thickness" : 0.16,
+          "openings" : [ {
+            "id" : "248ngm4cq2hgidqdf39h3xypa",
+            "width" : 0.721352637412279,
+            "relativeCenter" : 0.39708228431857284,
+            "type" : "doorway",
+            "height" : 2.1302499771118164,
+            "lowerElevation" : 0.14674997329711914,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "xcx3uiq1tq7k2snb3shs35rba",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "1mrw5f9ccikg1xstd7rn4cpza",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -1.366450155586066,
+              "y" : 1.7020025946262938
+            }
+          }, {
+            "id" : "5n9qgfzzwy53km59a1m610h1c",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -1.3611612100164063,
+              "y" : 5.516407433711553
+            }
+          } ],
+          "centerLineBias" : 0.6,
+          "thickness" : 0.16,
+          "openings" : [ {
+            "id" : "5f6hue02pfm09cdrk4tc9cdxa",
+            "width" : 2.3547010914866466,
+            "relativeCenter" : 0.49305638211665187,
+            "type" : "doorway",
+            "height" : 1.4049999713897705,
+            "lowerElevation" : 0.9150000214576721,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "ympqbeckyg6dhnzunegddqhxa",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "hxyz34zb1khf1m5wfzw7dy38a",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.0635297826986285,
+              "y" : -2.000217134171957
+            }
+          }, {
+            "id" : "244z056usg34dwhpe9fq7s4rd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 9.362401948264074,
+              "y" : -2.007655398321713
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.15,
+          "openings" : [ {
+            "id" : "hdn154p6sds07zw5f8b8c53ha",
+            "width" : 0.8011232025834403,
+            "relativeCenter" : 0.21220739043306636,
+            "type" : "doorway",
+            "height" : 2.0268421173095703,
+            "lowerElevation" : 0.14635056257247925,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "z4irnxd19pf6tf09rn47us98b",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "3sbudr8bksqp1hqb7qxwixqgb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 7.852073951705536,
+              "y" : 0.6844192182942853
+            }
+          }, {
+            "id" : "h0hwumfkmhsu9hec5zm94p1zd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 7.853208127597663,
+              "y" : 1.4819806305809722
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.13,
+          "openings" : [ ]
+        }, {
+          "id" : "040dst6r9smhageyyq5575uqd",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "5hiif4by7n4eygbffgpbse6zd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.070518057215403,
+              "y" : 3.004490609276439
+            }
+          }, {
+            "id" : "4ka3s5g0s4hssr80xhf80cand",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.073972383031738,
+              "y" : 5.508886642588126
+            }
+          } ],
+          "centerLineBias" : 0.62,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "14fmkiwek9e6rrpkwub30k5ua",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "m65firgba8mz0mykfkwu7mggb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.066955176963598,
+              "y" : 0.3899835740037155
+            }
+          }, {
+            "id" : "6e4aespr084zy04i7k6d0hxgc",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.06844418788783,
+              "y" : 1.4872923845823296
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.12,
+          "openings" : [ {
+            "id" : "k43pt9yua0bku37mqnyhcriwd",
+            "width" : 0.6988909172653123,
+            "relativeCenter" : 0.5168038337979903,
+            "type" : "doorway",
+            "height" : 2.0190682411193848,
+            "lowerElevation" : 0.15169870853424072,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "141kzk2f5k24xaigqrgw0y1xa",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "atm45enuii4i227whw0g7w7ta",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 9.357839549872056,
+              "y" : -5.24120516445815
+            }
+          }, {
+            "id" : "9xth86kkskcm51zg75mgemchd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.401295726270188,
+              "y" : -5.232796557189179
+            }
+          } ],
+          "centerLineBias" : 0.6,
+          "thickness" : 0.16,
+          "openings" : [ {
+            "id" : "c6a6e2dh33ruw0mgp8kwmf5mc",
+            "width" : 2.2715970248008595,
+            "relativeCenter" : 0.66279726874458,
+            "type" : "doorway",
+            "height" : 1.3799999952316284,
+            "lowerElevation" : 0.880000114440918,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "2czneie8ari7smeysxhsd5d1d",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "m65firgba8mz0mykfkwu7mggb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.066955176963598,
+              "y" : 0.3899835740037155
+            }
+          }, {
+            "id" : "1bi8h1k5a8f8perp52d0n6mbc",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 0.7965065107292535,
+              "y" : 0.39457333597344985
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.13,
+          "openings" : [ ]
+        }, {
+          "id" : "9c51bfexpknewdzezdu7eqgkb",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "25kk9sq8iekq4u21k9kfkhwta",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -2.7351411463132913,
+              "y" : -0.5108954231754269
+            }
+          }, {
+            "id" : "spwhf82pmag4ze89fgdx48tzd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -2.432448460310069,
+              "y" : -0.5113147263622084
+            }
+          } ],
+          "centerLineBias" : 0.59,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "kdck9ip4hymqw2zb8ce8rb5gb",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "9xth86kkskcm51zg75mgemchd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.401295726270188,
+              "y" : -5.232796557189179
+            }
+          }, {
+            "id" : "rc8ucz6fd0ptq7guw495h96hd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -2.7417820914725968,
+              "y" : -5.22413165954255
+            }
+          } ],
+          "centerLineBias" : 0.6,
+          "thickness" : 0.16,
+          "openings" : [ {
+            "id" : "gi6nwkpe5areruhng6wmeta1c",
+            "width" : 0.5622829028417379,
+            "relativeCenter" : 0.33914223126344023,
+            "type" : "doorway",
+            "height" : 1.3589999973773956,
+            "lowerElevation" : 0.843999981880188,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          }, {
+            "id" : "92yicyyyks98ke0bhi9xes2cd",
+            "width" : 1.95362276240555,
+            "relativeCenter" : 0.5498882601360957,
+            "type" : "doorway",
+            "height" : 1.382624939084053,
+            "lowerElevation" : 0.9045000076293945,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "zdekbrdtncmiu38war6hq3ipb",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "c85dx0tt0aqtnairc0xsuqzda",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.4036280156354297,
+              "y" : -3.5789920216346345
+            }
+          }, {
+            "id" : "4btpfhe278xt01t7a20yws9ub",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.4079543885472368,
+              "y" : -0.5197827615699899
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.13,
+          "openings" : [ ]
+        }, {
+          "id" : "35sztma6cn8t2tgsdw7bthiib",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "y06tdct7f7dkkhmwuq8y5ncka",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 6.928195804012616,
+              "y" : 1.483307548312421
+            }
+          }, {
+            "id" : "6e4aespr084zy04i7k6d0hxgc",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.06844418788783,
+              "y" : 1.4872923845823296
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.12,
+          "openings" : [ ]
+        }, {
+          "id" : "7nekmbfta81hdgwwbpp838dcc",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "7exw59488aaqiz70m0rhhrksc",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.12820497203356,
+              "y" : 3.005796486004558
+            }
+          }, {
+            "id" : "xp8f2y1wsd25y2m0tb5u8q5bd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.129297859516801,
+              "y" : 3.7858989401503598
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.13,
+          "openings" : [ ]
+        }, {
+          "id" : "7dccm0zewqz2ihehdpi5yf57c",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "c4zi5hqbpwdumwxe8f6hwqf4d",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 7.5149582918363445,
+              "y" : 2.541900955758955
+            }
+          }, {
+            "id" : "iki589yw64e5wd243yrqq8egb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 6.92967491812425,
+              "y" : 2.5427246037506666
+            }
+          } ],
+          "centerLineBias" : 0.6,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "7nce1g9i9ycgu6wzr3w7iidfa",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "1e9bsk9a10erqg6st32afmagd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 7.854018917409097,
+              "y" : 2.0517840435092327
+            }
+          }, {
+            "id" : "h0hwumfkmhsu9hec5zm94p1zd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 7.853208127597663,
+              "y" : 1.4819806305809722
+            }
+          } ],
+          "centerLineBias" : 0.41000000000000003,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "b6f3ugpqbitifefe0hd1rhdza",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "5bwe98i8gzeku750fn170pgma",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 2.084267691640687,
+              "y" : 3.7873623820374247
+            }
+          }, {
+            "id" : "xp8f2y1wsd25y2m0tb5u8q5bd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.129297859516801,
+              "y" : 3.7858989401503598
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.13,
+          "openings" : [ ]
+        }, {
+          "id" : "fydyd0ia291ncd4fwpudazrxa",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "np0388emmh1r7naciy0xt6sqb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.061307846256537,
+              "y" : -3.5799257991652933
+            }
+          }, {
+            "id" : "c85dx0tt0aqtnairc0xsuqzda",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.4036280156354297,
+              "y" : -3.5789920216346345
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.13,
+          "openings" : [ ]
+        }, {
+          "id" : "nypxd0k4db72ribnwiwq8igzd",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "244z056usg34dwhpe9fq7s4rd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 9.362401948264074,
+              "y" : -2.007655398321713
+            }
+          }, {
+            "id" : "s3anhnxh32h6s1kmmpc5feswa",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 9.368097324164328,
+              "y" : 2.0496487892947886
+            }
+          } ],
+          "centerLineBias" : 0.4,
+          "thickness" : 0.16,
+          "openings" : [ {
+            "id" : "3h3nwbas97isdddeqxa7zny7d",
+            "width" : 1.674698649732,
+            "relativeCenter" : 0.22638065369746416,
+            "type" : "doorway",
+            "height" : 1.5012499690055847,
+            "lowerElevation" : 0.828000009059906,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "763ey4ss5pu23xge0hrcf3z7c",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "c4zi5hqbpwdumwxe8f6hwqf4d",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 7.5149582918363445,
+              "y" : 2.541900955758955
+            }
+          }, {
+            "id" : "hp0dh3k80rgy6ebxcbsr3d1rb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 7.519120678988137,
+              "y" : 5.504122554842776
+            }
+          } ],
+          "centerLineBias" : 0.4,
+          "thickness" : 0.16,
+          "openings" : [ {
+            "id" : "cftdrbf3gb6sbx4csrf1eus7d",
+            "width" : 1.7601348499122247,
+            "relativeCenter" : 0.3199067420949727,
+            "type" : "doorway",
+            "height" : 1.472000002861023,
+            "lowerElevation" : 0.8410000205039978,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "cf6m9665e9ctxhckn68zchu0d",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "hxyz34zb1khf1m5wfzw7dy38a",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.0635297826986285,
+              "y" : -2.000217134171957
+            }
+          }, {
+            "id" : "np0388emmh1r7naciy0xt6sqb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.061307846256537,
+              "y" : -3.5799257991652933
+            }
+          } ],
+          "centerLineBias" : 0.04999999999999993,
+          "thickness" : 0.07,
+          "openings" : [ ]
+        }, {
+          "id" : "5qqkwtxm2tzturiknu9002qxb",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "4btpfhe278xt01t7a20yws9ub",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.4079543885472368,
+              "y" : -0.5197827615699899
+            }
+          }, {
+            "id" : "c3cd2qgspt3490td5t1h9b6pb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.065610043234139,
+              "y" : -0.5207131211844134
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.13,
+          "openings" : [ ]
+        }, {
+          "id" : "cg8e3wnrhxhsxfa4ucqgc71sb",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "1mrw5f9ccikg1xstd7rn4cpza",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -1.366450155586066,
+              "y" : 1.7020025946262938
+            }
+          }, {
+            "id" : "356dnx0p176iy1dew9bq7hdmc",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -1.763608304099536,
+              "y" : 1.7025527736640507
+            }
+          } ],
+          "centerLineBias" : 0.88,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "g8ir62gnx11exhf8rqcuidbdc",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "7exw59488aaqiz70m0rhhrksc",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.12820497203356,
+              "y" : 3.005796486004558
+            }
+          }, {
+            "id" : "723xci7h7xurqdef6q3mi8nnd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.126351170845215,
+              "y" : 1.6958593146795546
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.13,
+          "openings" : [ ]
+        }, {
+          "id" : "grge1rc13k7qqdiq7k0hg7skb",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "1mrw5f9ccikg1xstd7rn4cpza",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -1.366450155586066,
+              "y" : 1.7020025946262938
+            }
+          }, {
+            "id" : "6ksqs53044fn7eqdpdmkx37ed",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -1.255407389536864,
+              "y" : 1.7018430545621563
+            }
+          } ],
+          "centerLineBias" : 0.28,
+          "thickness" : 0.2,
+          "openings" : [ ]
+        }, {
+          "id" : "k8qzwyzb6quzmpsbipwy31cwa",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "y06tdct7f7dkkhmwuq8y5ncka",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 6.928195804012616,
+              "y" : 1.483307548312421
+            }
+          }, {
+            "id" : "h0hwumfkmhsu9hec5zm94p1zd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 7.853208127597663,
+              "y" : 1.4819806305809722
+            }
+          } ],
+          "centerLineBias" : 0.61,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "1re5zar8yazrtrukwx3dg1wga",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "25kk9sq8iekq4u21k9kfkhwta",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -2.7351411463132913,
+              "y" : -0.5108954231754269
+            }
+          }, {
+            "id" : "rc8ucz6fd0ptq7guw495h96hd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -2.7417820914725968,
+              "y" : -5.22413165954255
+            }
+          } ],
+          "centerLineBias" : 0.4,
+          "thickness" : 0.16,
+          "openings" : [ {
+            "id" : "rqfizyz2889fh1si48ygtpzaa",
+            "width" : 2.567126659732859,
+            "relativeCenter" : 0.49207802287157953,
+            "type" : "doorway",
+            "height" : 1.4134570062160492,
+            "lowerElevation" : 0.9050000309944153,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "e92sb401ac4e8yabzmubpy07c",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "4ka3s5g0s4hssr80xhf80cand",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.073972383031738,
+              "y" : 5.508886642588126
+            }
+          }, {
+            "id" : "dr9ecwy894h8ex8h4eqmhig1c",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 2.086673936310647,
+              "y" : 5.511629591320979
+            }
+          } ],
+          "centerLineBias" : 0.4,
+          "thickness" : 0.16,
+          "openings" : [ {
+            "id" : "9377xfeydrcua80pgez32mx8b",
+            "width" : 0.6799575647185464,
+            "relativeCenter" : 0.289922000615123,
+            "type" : "doorway",
+            "height" : 0.9652500301599503,
+            "lowerElevation" : 1.2927499413490295,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "g1gft7u8s8adfisyz0ut9dp1d",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "6ksqs53044fn7eqdpdmkx37ed",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -1.255407389536864,
+              "y" : 1.7018430545621563
+            }
+          }, {
+            "id" : "iu45a4enbu1rq0p0asmkz1c8d",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -1.2585034062801557,
+              "y" : -0.5130161041093257
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.14,
+          "openings" : [ {
+            "id" : "4kd3kuutd6bfykyanaet6293c",
+            "width" : 0.8247031759254978,
+            "relativeCenter" : 0.5061224896462253,
+            "type" : "doorway",
+            "height" : 2.0269999504089355,
+            "lowerElevation" : 0.1809999942779541,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          }, {
+            "id" : "15q8tn2ybgefit6as04uz9npb",
+            "width" : 0.5471891017753543,
+            "relativeCenter" : 0.18853954620400495,
+            "type" : "doorway",
+            "height" : 2.378000020980835,
+            "lowerElevation" : 0.17699992656707764,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "qs8n5cqzp2wgigbfhw80u1u3a",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "7k5hpdas6rcp6nixp3w32mbxa",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 0.7951982358100719,
+              "y" : -0.5160209376142789
+            }
+          }, {
+            "id" : "1bi8h1k5a8f8perp52d0n6mbc",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 0.7965065107292535,
+              "y" : 0.39457333597344985
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.13,
+          "openings" : [ {
+            "id" : "0ix5n3hb9edgzhy2thbnhh04c",
+            "width" : 0.7410409396611388,
+            "relativeCenter" : 0.521721290072144,
+            "type" : "doorway",
+            "height" : 2.147522509098053,
+            "lowerElevation" : 0.3987046480178833,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "rhecnkc7mqipu3qmi4mhp6wsa",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "5bwe98i8gzeku750fn170pgma",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 2.084267691640687,
+              "y" : 3.7873623820374247
+            }
+          }, {
+            "id" : "dr9ecwy894h8ex8h4eqmhig1c",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 2.086673936310647,
+              "y" : 5.511629591320979
+            }
+          } ],
+          "centerLineBias" : 0.4,
+          "thickness" : 0.17,
+          "openings" : [ ]
+        }, {
+          "id" : "x14e7711p8ua836bgh4br4imd",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "6ksqs53044fn7eqdpdmkx37ed",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -1.255407389536864,
+              "y" : 1.7018430545621563
+            }
+          }, {
+            "id" : "7kzrffccb0d5mnfirm8qbzk1b",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 0.798335529938362,
+              "y" : 1.6990485255897594
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.11,
+          "openings" : [ ]
+        } ]
+      }, {
+        "id" : "h0ysdfsrzyt6errbx1x8g92wc",
+        "layer" : {
+          "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "edges" : [ {
+          "id" : "i23zafk0w8px5f40hqztysuwa",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "zt5bxhbbuyri8wwce0x9kdubb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -0.3537706581524049,
+              "y" : -4.074589852767622
+            }
+          }, {
+            "id" : "d24zrtb187e7ezpbcppwmiyna",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -0.35487934109590064,
+              "y" : -4.859501136118019
+            }
+          } ],
+          "centerLineBias" : 0.6,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "8aem40sk8znzxx7bc34u6wrgb",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "qzbzcnb5t054z77r7z13nwx7c",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.0374601167117605,
+              "y" : 5.508859810402418
+            }
+          }, {
+            "id" : "diysam61n7e93s9k1cf5ea07c",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.036969387671091,
+              "y" : 5.154560956798374
+            }
+          } ],
+          "centerLineBias" : 0.6,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "c3e9bdqrbgrk58yrt29whw5td",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "223mbcdt4tikb2eywaf12pmhb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.5948517996912885,
+              "y" : -2.5345464281021504
+            }
+          }, {
+            "id" : "spfy2ztq0d730n4kxnqn5hp8d",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.5941176246442343,
+              "y" : -3.067781430083351
+            }
+          } ],
+          "centerLineBias" : 0.6,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "kuqf0um05azwy3ueun74sbnhd",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "zw9nnw4aepth7wr40x8h8qx0a",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 2.108283789741015,
+              "y" : -3.0657159927861835
+            }
+          }, {
+            "id" : "spfy2ztq0d730n4kxnqn5hp8d",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.5941176246442343,
+              "y" : -3.067781430083351
+            }
+          } ],
+          "centerLineBias" : 0.4,
+          "thickness" : 0.16,
+          "openings" : [ {
+            "id" : "cdb44gnaxzh1rexzyykz4ps0d",
+            "width" : 0.8715640946964838,
+            "relativeCenter" : 0.47959128660238654,
+            "type" : "doorway",
+            "height" : 1.8501680046319962,
+            "lowerElevation" : 2.921456813812256,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "k3d9ez8hmupe1ad5r0hzbn34c",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "g818q6fn9r4ki5fzqnkcrp2bd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 5.8421835956673815,
+              "y" : 2.2196970236598803
+            }
+          }, {
+            "id" : "q017trmxbwi82smypi1skcwtc",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.943047296685964,
+              "y" : 2.220996255101959
+            }
+          } ],
+          "centerLineBias" : 0.6,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "238hqqqxdrp7czx6tp5i093hc",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "wyp9ydka5gpn4gddfdz5tczpb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.5127014911541807,
+              "y" : 1.2912796520076086
+            }
+          }, {
+            "id" : "hcbaffwa067rzybsd9ep3ha0b",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.125657218162918,
+              "y" : 1.291844853057624
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.13,
+          "openings" : [ ]
+        }, {
+          "id" : "gman6yywrya0acfc00ip2434b",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "g84k6nndkw5mazik2mnkysn8c",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 1.2476956199223417,
+              "y" : -0.5168523015485892
+            }
+          }, {
+            "id" : "chquww8w8773utqw8xsgcgpbd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 2.1118436863386316,
+              "y" : -0.51810035060979
+            }
+          } ],
+          "centerLineBias" : 0.38,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "pmt1re7262t89ruazpxgsbdtc",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "t62s6nhdw1st2bytez3xwfebc",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.056263523164113,
+              "y" : 0.3899160923928603
+            }
+          }, {
+            "id" : "0gyw7hzs2i527fs2kr0ep9snb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.511386758053075,
+              "y" : 0.3907018488310354
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.13,
+          "openings" : [ ]
+        }, {
+          "id" : "q4kktd1e3utzi8ecrcr0tr52a",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "zt5bxhbbuyri8wwce0x9kdubb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -0.3537706581524049,
+              "y" : -4.074589852767622
+            }
+          }, {
+            "id" : "i36t056wiwrrywcqbypd71qrb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 2.1068705982963083,
+              "y" : -4.078034677591761
+            }
+          } ],
+          "centerLineBias" : 0.4,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "q471g1mp9w0mffr9ne0wc7c3a",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "dihp2d0gxy3038mxa0ugahrna",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.062255102840223,
+              "y" : -2.8634677805795987
+            }
+          }, {
+            "id" : "shpimd58mih57qsi4426s9nnc",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 5.206736122488536,
+              "y" : -2.8650791580278314
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.13,
+          "openings" : [ {
+            "id" : "07piy3ify0qd334zsz9ge9dsc",
+            "width" : 0.7209548993028697,
+            "relativeCenter" : 0.46745393272694147,
+            "type" : "doorway",
+            "height" : 1.9649971425533295,
+            "lowerElevation" : 2.9079747200012207,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "bx8m2qk4xufk8ik4zezyc3dqa",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "98ehcc5cmabhme917wes16s7d",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.124355173517988,
+              "y" : 0.39126588889865904
+            }
+          }, {
+            "id" : "hcbaffwa067rzybsd9ep3ha0b",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.125657218162918,
+              "y" : 1.291844853057624
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.13,
+          "openings" : [ ]
+        }, {
+          "id" : "ixgk9q1an2duip5qzqhmiz96a",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "98ehcc5cmabhme917wes16s7d",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.124355173517988,
+              "y" : 0.39126588889865904
+            }
+          }, {
+            "id" : "0gyw7hzs2i527fs2kr0ep9snb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.511386758053075,
+              "y" : 0.3907018488310354
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.13,
+          "openings" : [ ]
+        }, {
+          "id" : "kx4a6iqc745m0iz4r526z7fdd",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "9259dy67wkah5tu8m9q487qwb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 1.2503009469742083,
+              "y" : 1.294558766390024
+            }
+          }, {
+            "id" : "82f8pamt8eg6kf0uf0ni6sdyc",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 0.23257627888605484,
+              "y" : 1.2959908710140287
+            }
+          } ],
+          "centerLineBias" : 0.5800000000000001,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "p5atrnffipg3hcpnc9796tqsb",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "zw9nnw4aepth7wr40x8h8qx0a",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 2.108283789741015,
+              "y" : -3.0657159927861835
+            }
+          }, {
+            "id" : "i36t056wiwrrywcqbypd71qrb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 2.1068705982963083,
+              "y" : -4.078034677591761
+            }
+          } ],
+          "centerLineBias" : 0.62,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "0xsrxn4ab0enckf8hh990pwwa",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "9259dy67wkah5tu8m9q487qwb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 1.2503009469742083,
+              "y" : 1.294558766390024
+            }
+          }, {
+            "id" : "a0wynrahr34mduxr7h3nng9cb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 1.2490117397228757,
+              "y" : 0.3939508137316629
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "45zaxgmh40sdhqtkgi4r9mdxa",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "6g0uk43p1dmbrkshkf7eeyqya",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.9188433650902588,
+              "y" : -2.534996091520581
+            }
+          }, {
+            "id" : "0s8tepnh2wgqw93t0z3nfg4pc",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.9184025529920037,
+              "y" : -2.8632769240183076
+            }
+          } ],
+          "centerLineBias" : 0.4,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "9dbxgrnsw99sgcwrycfutsc5d",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "6g0uk43p1dmbrkshkf7eeyqya",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.9188433650902588,
+              "y" : -2.534996091520581
+            }
+          }, {
+            "id" : "223mbcdt4tikb2eywaf12pmhb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.5948517996912885,
+              "y" : -2.5345464281021504
+            }
+          } ],
+          "centerLineBias" : 0.6,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "kekwyexz7fstft1m772k2ssna",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "hn6xk0qcpdihf0ndru86acegc",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 2.1101869883766344,
+              "y" : -1.6945005470143115
+            }
+          }, {
+            "id" : "zw9nnw4aepth7wr40x8h8qx0a",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 2.108283789741015,
+              "y" : -3.0657159927861835
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.12,
+          "openings" : [ {
+            "id" : "d4mxgxpzsrptrq40ggsf6f8ub",
+            "width" : 0.7609504455817052,
+            "relativeCenter" : 0.6295955074588471,
+            "type" : "doorway",
+            "height" : 1.9668768048286438,
+            "lowerElevation" : 2.9241172075271606,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "pphrayat9i4fiupp2gmwgy46b",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "9yy58t9cw5zaytm1bik8cnxmd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.972465357409475,
+              "y" : 5.153212204955416
+            }
+          }, {
+            "id" : "x74hnehzykf5k96yex0ptdr8c",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.970960964738177,
+              "y" : 4.121076914246502
+            }
+          } ],
+          "centerLineBias" : 0.6,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "tp46qtddceegzud6q0cns6x2b",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "hn6xk0qcpdihf0ndru86acegc",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 2.1101869883766344,
+              "y" : -1.6945005470143115
+            }
+          }, {
+            "id" : "chquww8w8773utqw8xsgcgpbd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 2.1118436863386316,
+              "y" : -0.51810035060979
+            }
+          } ],
+          "centerLineBias" : 0.62,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "2e8s6nbxb0m06b6zd6ug63nrd",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "cf52h5z8bi6z94822kaxs42sb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -2.7150175112546897,
+              "y" : -4.856182960294111
+            }
+          }, {
+            "id" : "d24zrtb187e7ezpbcppwmiyna",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -0.35487934109590064,
+              "y" : -4.859501136118019
+            }
+          } ],
+          "centerLineBias" : 0.4,
+          "thickness" : 0.16,
+          "openings" : [ {
+            "id" : "4ngacyw25gpyxz6uzu0qsi0cc",
+            "width" : 0.6577646058464754,
+            "relativeCenter" : 0.7925614918659025,
+            "type" : "doorway",
+            "height" : 1.1840314865112305,
+            "lowerElevation" : 3.55621874332428,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          }, {
+            "id" : "3ee6bkh9ea3wpt7b38z2egdtd",
+            "width" : 0.7519147664141196,
+            "relativeCenter" : 0.4757681345122664,
+            "type" : "doorway",
+            "height" : 1.194000005722046,
+            "lowerElevation" : 3.557999908924103,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "3p05zfxxb0fkun4eeipkz1mnd",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "b5cna9zp9h8f11wytf5qiqbrd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 5.844905075355703,
+              "y" : 4.119822196276058
+            }
+          }, {
+            "id" : "g818q6fn9r4ki5fzqnkcrp2bd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 5.8421835956673815,
+              "y" : 2.2196970236598803
+            }
+          } ],
+          "centerLineBias" : 0.6,
+          "thickness" : 0.16,
+          "openings" : [ {
+            "id" : "au6ygtqtxxir418repm5uhxrd",
+            "width" : 1.2023413306679258,
+            "relativeCenter" : 0.4961707341053284,
+            "type" : "doorway",
+            "height" : 0.7763417363166809,
+            "lowerElevation" : 4.157999932765961,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "46zfcq3x3is3p7md557a5ik4b",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "9yy58t9cw5zaytm1bik8cnxmd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.972465357409475,
+              "y" : 5.153212204955416
+            }
+          }, {
+            "id" : "diysam61n7e93s9k1cf5ea07c",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.036969387671091,
+              "y" : 5.154560956798374
+            }
+          } ],
+          "centerLineBias" : 0.4,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "76dcya6nfpd3kpsk6y3ae4bfd",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "5ee91fctnap059pn2ucyqhtcc",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 7.637919717025082,
+              "y" : -1.6910961993870552
+            }
+          }, {
+            "id" : "y8w8aurq0zz414x1hwh28dqzd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 5.208417527545153,
+              "y" : -1.6876894657059516
+            }
+          } ],
+          "centerLineBias" : 0.4,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "0q39az64cc78z919e02xeb1na",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "0s8tepnh2wgqw93t0z3nfg4pc",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.9184025529920037,
+              "y" : -2.8632769240183076
+            }
+          }, {
+            "id" : "dihp2d0gxy3038mxa0ugahrna",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.062255102840223,
+              "y" : -2.8634677805795987
+            }
+          } ],
+          "centerLineBias" : 0.39,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "9zguh9dheekw7m8345r0npz9d",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "b5cna9zp9h8f11wytf5qiqbrd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 5.844905075355703,
+              "y" : 4.119822196276058
+            }
+          }, {
+            "id" : "x74hnehzykf5k96yex0ptdr8c",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.970960964738177,
+              "y" : 4.121076914246502
+            }
+          } ],
+          "centerLineBias" : 0.4,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "b8599k0yx7mctd7y114ynd1xd",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "hn6xk0qcpdihf0ndru86acegc",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 2.1101869883766344,
+              "y" : -1.6945005470143115
+            }
+          }, {
+            "id" : "xxz6ue1uz2hw7pmzbcqcxnucd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -2.710561325823378,
+              "y" : -1.687716663864569
+            }
+          } ],
+          "centerLineBias" : 0.37,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "fgrnkpbb2fi42qft8453u6btb",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "a0wynrahr34mduxr7h3nng9cb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 1.2490117397228757,
+              "y" : 0.3939508137316629
+            }
+          }, {
+            "id" : "g84k6nndkw5mazik2mnkysn8c",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 1.2476956199223417,
+              "y" : -0.5168523015485892
+            }
+          } ],
+          "centerLineBias" : 0.32999999999999996,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "ggf6pf48thezngd3bw7rn0rdb",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "ae2fb4ht3mcg2hpy856dpqzta",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.941700987250726,
+              "y" : 1.289189291248448
+            }
+          }, {
+            "id" : "a5nr8e9s0mwixd4uqewwi7eud",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 5.212625848174261,
+              "y" : 1.2887997910403395
+            }
+          } ],
+          "centerLineBias" : 0.58,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "qg8n2hk8qz287n43sui51aasd",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "9259dy67wkah5tu8m9q487qwb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 1.2503009469742083,
+              "y" : 1.294558766390024
+            }
+          }, {
+            "id" : "hcbaffwa067rzybsd9ep3ha0b",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.125657218162918,
+              "y" : 1.291844853057624
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.13,
+          "openings" : [ {
+            "id" : "9133thi9aia4xyk6383a449wd",
+            "width" : 0.6971081032479194,
+            "relativeCenter" : 0.5704295554392518,
+            "type" : "doorway",
+            "height" : 1.9553641080856323,
+            "lowerElevation" : 2.9023125171661377,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "q0m7qsfia1hxkusdkksd0i2xd",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "9ncuc4p27utdb6795i65gpxta",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 0.23846990850587405,
+              "y" : 5.514163876057911
+            }
+          }, {
+            "id" : "qzbzcnb5t054z77r7z13nwx7c",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.0374601167117605,
+              "y" : 5.508859810402418
+            }
+          } ],
+          "centerLineBias" : 0.6,
+          "thickness" : 0.16,
+          "openings" : [ {
+            "id" : "xgk8ugc2s4k6pbg1ptr019hid",
+            "width" : 0.9384788378081047,
+            "relativeCenter" : 0.7791559017689362,
+            "type" : "doorway",
+            "height" : 1.190500020980835,
+            "lowerElevation" : 3.493000030517578,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "y8y3d56pznhddbtx52s9zpc4d",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "a5nr8e9s0mwixd4uqewwi7eud",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 5.212625848174261,
+              "y" : 1.2887997910403395
+            }
+          }, {
+            "id" : "y8w8aurq0zz414x1hwh28dqzd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 5.208417527545153,
+              "y" : -1.6876894657059516
+            }
+          } ],
+          "centerLineBias" : 0.6,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "3g8z8d9ms5ysn4dsdh2678aqb",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "ae2fb4ht3mcg2hpy856dpqzta",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.941700987250726,
+              "y" : 1.289189291248448
+            }
+          }, {
+            "id" : "wyp9ydka5gpn4gddfdz5tczpb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.5127014911541807,
+              "y" : 1.2912796520076086
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.13,
+          "openings" : [ {
+            "id" : "rebfuiqgtybx6de66x62wqq9b",
+            "width" : 0.7910374977990734,
+            "relativeCenter" : 0.6380820163319977,
+            "type" : "doorway",
+            "height" : 1.933538556098938,
+            "lowerElevation" : 2.900546431541443,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "dsd5z0aiuk82z4e3ytxiw5cxa",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "ae2fb4ht3mcg2hpy856dpqzta",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.941700987250726,
+              "y" : 1.289189291248448
+            }
+          }, {
+            "id" : "q017trmxbwi82smypi1skcwtc",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.943047296685964,
+              "y" : 2.220996255101959
+            }
+          } ],
+          "centerLineBias" : 0.4,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "khw4x4m6zkwy7c4peq2ieggqd",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "rwimdbh4aapf8fz0q0xm49n4a",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 7.634029149202952,
+              "y" : -4.4685189973662265
+            }
+          }, {
+            "id" : "5ee91fctnap059pn2ucyqhtcc",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 7.637919717025082,
+              "y" : -1.6910961993870552
+            }
+          } ],
+          "centerLineBias" : 0.4,
+          "thickness" : 0.16,
+          "openings" : [ {
+            "id" : "uaa03qk2y7rk6ckiihssrcgra",
+            "width" : 0.7572898220618479,
+            "relativeCenter" : 0.7020725800036179,
+            "type" : "doorway",
+            "height" : 1.293750025331974,
+            "lowerElevation" : 3.490000031888485,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "mhu3pbg3mby21kx16d4nucqca",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "9ncuc4p27utdb6795i65gpxta",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 0.23846990850587405,
+              "y" : 5.514163876057911
+            }
+          }, {
+            "id" : "82f8pamt8eg6kf0uf0ni6sdyc",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 0.23257627888605484,
+              "y" : 1.2959908710140287
+            }
+          } ],
+          "centerLineBias" : 0.4,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "shgxtginhb8d6mi6xbfh33f5c",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "98ehcc5cmabhme917wes16s7d",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.124355173517988,
+              "y" : 0.39126588889865904
+            }
+          }, {
+            "id" : "a0wynrahr34mduxr7h3nng9cb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 1.2490117397228757,
+              "y" : 0.3939508137316629
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.13,
+          "openings" : [ ]
+        }, {
+          "id" : "shh3kd71qxpyn8k2ci2w9acdc",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "rwimdbh4aapf8fz0q0xm49n4a",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 7.634029149202952,
+              "y" : -4.4685189973662265
+            }
+          }, {
+            "id" : "f2m2cpwuwqqh0desqnebet67d",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.060008378406469,
+              "y" : -4.46350977172234
+            }
+          } ],
+          "centerLineBias" : 0.6,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        }, {
+          "id" : "ss92krtfcc60xc9q1k7fnbddc",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "wyp9ydka5gpn4gddfdz5tczpb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.5127014911541807,
+              "y" : 1.2912796520076086
+            }
+          }, {
+            "id" : "0gyw7hzs2i527fs2kr0ep9snb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 3.511386758053075,
+              "y" : 0.3907018488310354
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.13,
+          "openings" : [ {
+            "id" : "72q0b27asgtquwas9qge5yqsa",
+            "width" : 0.7532136989778709,
+            "relativeCenter" : 0.5096397733628288,
+            "type" : "doorway",
+            "height" : 1.9490000009536743,
+            "lowerElevation" : 2.9039998054504395,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "y1et8ihutfz5pygtzzdi9748c",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "y8w8aurq0zz414x1hwh28dqzd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 5.208417527545153,
+              "y" : -1.6876894657059516
+            }
+          }, {
+            "id" : "shpimd58mih57qsi4426s9nnc",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 5.206736122488536,
+              "y" : -2.8650791580278314
+            }
+          } ],
+          "centerLineBias" : 0.5,
+          "thickness" : 0.13,
+          "openings" : [ ]
+        }, {
+          "id" : "01m6hhp74ewsmfk02eenqha4a",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "xxz6ue1uz2hw7pmzbcqcxnucd",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -2.710561325823378,
+              "y" : -1.687716663864569
+            }
+          }, {
+            "id" : "cf52h5z8bi6z94822kaxs42sb",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : -2.7150175112546897,
+              "y" : -4.856182960294111
+            }
+          } ],
+          "centerLineBias" : 0.39,
+          "thickness" : 0.16,
+          "openings" : [ {
+            "id" : "hrmqs9q7mia3d3u820x5tzywa",
+            "width" : 0.5783408077201628,
+            "relativeCenter" : 0.26566260338877457,
+            "type" : "doorway",
+            "height" : 1.203000009059906,
+            "lowerElevation" : 3.593000113964081,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          }, {
+            "id" : "ngk6intpg0ard0w1d2h1mfacd",
+            "width" : 0.5758676294064228,
+            "relativeCenter" : 0.47696719294817125,
+            "type" : "doorway",
+            "height" : 1.1830000057816505,
+            "lowerElevation" : 3.5880000218749046,
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            }
+          } ]
+        }, {
+          "id" : "6hpwuxzcp01e50rc1fu59g2ub",
+          "layer" : {
+            "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "type" : "wall",
+          "vertices" : [ {
+            "id" : "f2m2cpwuwqqh0desqnebet67d",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.060008378406469,
+              "y" : -4.46350977172234
+            }
+          }, {
+            "id" : "dihp2d0gxy3038mxa0ugahrna",
+            "layer" : {
+              "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+            },
+            "position" : {
+              "x" : 4.062255102840223,
+              "y" : -2.8634677805795987
+            }
+          } ],
+          "centerLineBias" : 0.61,
+          "thickness" : 0.16,
+          "openings" : [ ]
+        } ]
+      } ],
+      "rooms" : [ {
+        "id" : "i3emtmx7sim7ifqtsc807qtxa",
+        "layer" : {
+          "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "floor" : {
+          "id" : "pd0i1c4yq9w0y2zsb07ed23sb"
+        },
+        "classifications" : [ {
+          "id" : "k4ww3sk359ntmwgr8s75hq22a",
+          "confidence" : 1.0,
+          "label" : "Void"
+        } ],
+        "boundary" : {
+          "edges" : [ {
+            "id" : "bwe4s680iqifc0ut6297p38gb"
+          }, {
+            "id" : "uw2xa14hwepp9ry1ta9rki1eb"
+          }, {
+            "id" : "7nekmbfta81hdgwwbpp838dcc"
+          }, {
+            "id" : "b6f3ugpqbitifefe0hd1rhdza"
+          }, {
+            "id" : "g8ir62gnx11exhf8rqcuidbdc"
+          } ]
+        },
+        "holes" : [ ],
+        "dimensionEstimates" : {
+          "area" : 1.731586349738985,
+          "areaIndoor" : null,
+          "width" : 0.8780215723959497,
+          "depth" : 1.9700429818100313,
+          "height" : null,
+          "units" : "metric"
+        },
+        "ceiling" : {
+          "planes" : null,
+          "maxHeight" : null,
+          "minHeight" : null
+        },
+        "label" : null,
+        "keywords" : [ "nonArea", "hide" ]
+      }, {
+        "id" : "pksbu53py2kqgiahqc3d44p7d",
+        "layer" : {
+          "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "floor" : {
+          "id" : "h0ysdfsrzyt6errbx1x8g92wc"
+        },
+        "classifications" : [ {
+          "id" : "k4ww3sk359ntmwgr8s75hq22a",
+          "confidence" : 1.0,
+          "label" : "Void"
+        } ],
+        "boundary" : {
+          "edges" : [ {
+            "id" : "238hqqqxdrp7czx6tp5i093hc"
+          }, {
+            "id" : "bx8m2qk4xufk8ik4zezyc3dqa"
+          }, {
+            "id" : "ixgk9q1an2duip5qzqhmiz96a"
+          }, {
+            "id" : "ss92krtfcc60xc9q1k7fnbddc"
+          } ]
+        },
+        "holes" : [ ],
+        "dimensionEstimates" : {
+          "area" : 0.19806843333292745,
+          "areaIndoor" : null,
+          "width" : 0.2570383406045151,
+          "depth" : 0.7705793340763222,
+          "height" : null,
+          "units" : "metric"
+        },
+        "ceiling" : {
+          "planes" : null,
+          "maxHeight" : null,
+          "minHeight" : null
+        },
+        "label" : null,
+        "keywords" : [ "nonArea", "hide" ]
+      }, {
+        "id" : "4zgy5afdb9eadqxq8qmauzh0d",
+        "layer" : {
+          "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "floor" : {
+          "id" : "pd0i1c4yq9w0y2zsb07ed23sb"
+        },
+        "classifications" : [ {
+          "id" : "k4ww3sk359ntmwgr8s75hq22a",
+          "confidence" : 1.0,
+          "label" : "Void"
+        } ],
+        "boundary" : {
+          "edges" : [ {
+            "id" : "3tu408tqgygs5rn9yaagdkgkd"
+          }, {
+            "id" : "zdekbrdtncmiu38war6hq3ipb"
+          }, {
+            "id" : "fydyd0ia291ncd4fwpudazrxa"
+          }, {
+            "id" : "cf6m9665e9ctxhckn68zchu0d"
+          }, {
+            "id" : "5qqkwtxm2tzturiknu9002qxb"
+          } ]
+        },
+        "holes" : [ ],
+        "dimensionEstimates" : {
+          "area" : 1.5433833187370487,
+          "areaIndoor" : null,
+          "width" : 0.5261684031246727,
+          "depth" : 2.929214011049427,
+          "height" : null,
+          "units" : "metric"
+        },
+        "ceiling" : {
+          "planes" : null,
+          "maxHeight" : null,
+          "minHeight" : null
+        },
+        "label" : null,
+        "keywords" : [ "nonArea", "hide" ]
+      }, {
+        "id" : "40zku7irh3zwswpnc4emt870d",
+        "layer" : {
+          "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "floor" : {
+          "id" : "tsmq1wak12rhgn0mawksxcwcd"
+        },
+        "classifications" : [ {
+          "id" : "k4ww3sk359ntmwgr8s75hq22a",
+          "confidence" : 1.0,
+          "label" : "Void"
+        } ],
+        "boundary" : {
+          "edges" : [ {
+            "id" : "6itw15btahd508m5i58gsm68b"
+          }, {
+            "id" : "cmx5nw97cxtb6c387mac32eqd"
+          }, {
+            "id" : "fe48w5une99nh8xrk5ziqrhbb"
+          }, {
+            "id" : "r8meatu84k16icw4ph0t69m5a"
+          } ]
+        },
+        "holes" : [ ],
+        "dimensionEstimates" : {
+          "area" : 0.7290737856066136,
+          "areaIndoor" : null,
+          "width" : 0.604553758518053,
+          "depth" : 1.2047462600729921,
+          "height" : null,
+          "units" : "metric"
+        },
+        "ceiling" : {
+          "planes" : null,
+          "maxHeight" : null,
+          "minHeight" : null
+        },
+        "label" : null,
+        "keywords" : [ "nonArea", "hide" ]
+      }, {
+        "id" : "613htqkzf66zz7hf7n8kzszed",
+        "layer" : {
+          "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "floor" : {
+          "id" : "tsmq1wak12rhgn0mawksxcwcd"
+        },
+        "classifications" : [ ],
+        "boundary" : {
+          "edges" : [ ]
+        },
+        "holes" : [ ],
+        "dimensionEstimates" : null,
+        "ceiling" : {
+          "planes" : null,
+          "maxHeight" : null,
+          "minHeight" : null
+        },
+        "label" : null,
+        "keywords" : [ ]
+      }, {
+        "id" : "cdz3fkt38kae7tapstpt0eaeb",
+        "layer" : {
+          "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "floor" : {
+          "id" : "tsmq1wak12rhgn0mawksxcwcd"
+        },
+        "classifications" : [ {
+          "id" : "byp7pz2tmt4ff47nhfx0uwzec",
+          "confidence" : 1.0,
+          "label" : "Other"
+        } ],
+        "boundary" : {
+          "edges" : [ {
+            "id" : "mt584cp1x32h1aggi8sw2h8cb"
+          }, {
+            "id" : "6itw15btahd508m5i58gsm68b"
+          }, {
+            "id" : "qkmu39wir4mddi562dzf3iw7b"
+          }, {
+            "id" : "2uhma4qk0rm20hr7new9htf0d"
+          }, {
+            "id" : "9bdt0xqsuab146cdqqq3k190a"
+          }, {
+            "id" : "cmx5nw97cxtb6c387mac32eqd"
+          }, {
+            "id" : "fx25tyukcgsgsqqrnxsdm78db"
+          }, {
+            "id" : "g5bxnt73t1q3736qwrya4h2nb"
+          }, {
+            "id" : "fe48w5une99nh8xrk5ziqrhbb"
+          }, {
+            "id" : "np8qn8cacawgkgxh5a8t4pwtd"
+          }, {
+            "id" : "tyfdzzfq2m1cg97dbp3i726fb"
+          }, {
+            "id" : "yptew4p0738rirnubi7apgypc"
+          }, {
+            "id" : "n8hgrag7c1tyg8wddbqwnfq2a"
+          }, {
+            "id" : "88h0c63f7r2nard4rzukrwg8b"
+          }, {
+            "id" : "9sqsf119463yutfnyznn1hs6c"
+          } ]
+        },
+        "holes" : [ {
+          "edges" : [ {
+            "id" : "c1z2sn3k9xg5h47gck80027ya"
+          } ]
+        }, {
+          "edges" : [ {
+            "id" : "1hgy74n1qm41csg0qym5efnpb"
+          } ]
+        } ],
+        "dimensionEstimates" : {
+          "area" : 68.46198715934554,
+          "areaIndoor" : 68.46198715934554,
+          "width" : null,
+          "depth" : null,
+          "height" : 2.129999876022339,
+          "units" : "metric"
+        },
+        "ceiling" : {
+          "planes" : [ {
+            "measurements" : [ {
+              "bottom" : {
+                "x" : 4.104996681213379,
+                "y" : 1.508001446723938,
+                "z" : -2.290167109091705
+              },
+              "height" : 2.1746857166290283
+            } ]
+          } ],
+          "maxHeight" : 2.1746857166290283,
+          "minHeight" : 2.1746857166290283
+        },
+        "label" : null,
+        "keywords" : [ "indoor" ]
+      }, {
+        "id" : "xy2x8mpaaqknp7q2c3nnbw1ma",
+        "layer" : {
+          "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "floor" : {
+          "id" : "tsmq1wak12rhgn0mawksxcwcd"
+        },
+        "classifications" : [ ],
+        "boundary" : {
+          "edges" : [ ]
+        },
+        "holes" : [ ],
+        "dimensionEstimates" : null,
+        "ceiling" : {
+          "planes" : null,
+          "maxHeight" : null,
+          "minHeight" : null
+        },
+        "label" : null,
+        "keywords" : [ ]
+      }, {
+        "id" : "tt6gm2a0463x9wmnx7rn6gugc",
+        "layer" : {
+          "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "floor" : {
+          "id" : "tsmq1wak12rhgn0mawksxcwcd"
+        },
+        "classifications" : [ {
+          "id" : "byp7pz2tmt4ff47nhfx0uwzec",
+          "confidence" : 1.0,
+          "label" : "Other"
+        } ],
+        "boundary" : {
+          "edges" : [ {
+            "id" : "pc9kwp8rwqahpae00ybg15uha"
+          }, {
+            "id" : "qwfu78hiy7xpixspqytzycksb"
+          }, {
+            "id" : "fx25tyukcgsgsqqrnxsdm78db"
+          }, {
+            "id" : "tyfdzzfq2m1cg97dbp3i726fb"
+          }, {
+            "id" : "r8meatu84k16icw4ph0t69m5a"
+          }, {
+            "id" : "88h0c63f7r2nard4rzukrwg8b"
+          } ]
+        },
+        "holes" : [ ],
+        "dimensionEstimates" : {
+          "area" : 19.54101279524059,
+          "areaIndoor" : 19.54101279524059,
+          "width" : 5.726381460185322,
+          "depth" : 3.4124390206582564,
+          "height" : 2.129999876022339,
+          "units" : "metric"
+        },
+        "ceiling" : {
+          "planes" : [ {
+            "measurements" : [ {
+              "bottom" : {
+                "x" : 0.42334237694740295,
+                "y" : -3.459995985031128,
+                "z" : -2.2084725677453876
+              },
+              "height" : 2.1294108629226685
+            } ]
+          } ],
+          "maxHeight" : 2.1294108629226685,
+          "minHeight" : 2.1294108629226685
+        },
+        "label" : null,
+        "keywords" : [ "indoor" ]
+      }, {
+        "id" : "h26t7ky77ew74yb0pg8qqf5rd",
+        "layer" : {
+          "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "floor" : {
+          "id" : "tsmq1wak12rhgn0mawksxcwcd"
+        },
+        "classifications" : [ {
+          "id" : "byp7pz2tmt4ff47nhfx0uwzec",
+          "confidence" : 1.0,
+          "label" : "Other"
+        } ],
+        "boundary" : {
+          "edges" : [ {
+            "id" : "mt584cp1x32h1aggi8sw2h8cb"
+          }, {
+            "id" : "rbrtwp0d56yx0hgz2saw0ykqb"
+          }, {
+            "id" : "n8hgrag7c1tyg8wddbqwnfq2a"
+          }, {
+            "id" : "a1upm1bn0meti0epwzc01xwmb"
+          } ]
+        },
+        "holes" : [ ],
+        "dimensionEstimates" : {
+          "area" : 6.78228250622433,
+          "areaIndoor" : 6.78228250622433,
+          "width" : 2.034864029772628,
+          "depth" : 3.332962992885216,
+          "height" : 2.2100000381469727,
+          "units" : "metric"
+        },
+        "ceiling" : {
+          "planes" : [ {
+            "measurements" : [ {
+              "bottom" : {
+                "x" : 0.03562472015619278,
+                "y" : 3.8096232414245605,
+                "z" : -2.270514132343846
+              },
+              "height" : 2.1964073181152344
+            } ]
+          } ],
+          "maxHeight" : 2.1964073181152344,
+          "minHeight" : 2.1964073181152344
+        },
+        "label" : null,
+        "keywords" : [ "indoor" ]
+      }, {
+        "id" : "3m54yff1z7crxaywd8if9rb0d",
+        "layer" : {
+          "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "floor" : {
+          "id" : "pd0i1c4yq9w0y2zsb07ed23sb"
+        },
+        "classifications" : [ ],
+        "boundary" : {
+          "edges" : [ ]
+        },
+        "holes" : [ ],
+        "dimensionEstimates" : null,
+        "ceiling" : {
+          "planes" : null,
+          "maxHeight" : null,
+          "minHeight" : null
+        },
+        "label" : null,
+        "keywords" : [ ]
+      }, {
+        "id" : "2qdmc5i9byxi79ry1pxdkqzea",
+        "layer" : {
+          "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "floor" : {
+          "id" : "pd0i1c4yq9w0y2zsb07ed23sb"
+        },
+        "classifications" : [ ],
+        "boundary" : {
+          "edges" : [ ]
+        },
+        "holes" : [ ],
+        "dimensionEstimates" : null,
+        "ceiling" : {
+          "planes" : null,
+          "maxHeight" : null,
+          "minHeight" : null
+        },
+        "label" : null,
+        "keywords" : [ ]
+      }, {
+        "id" : "a5f9age4zzxewres6iqux2emc",
+        "layer" : {
+          "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "floor" : {
+          "id" : "pd0i1c4yq9w0y2zsb07ed23sb"
+        },
+        "classifications" : [ {
+          "id" : "byp7pz2tmt4ff47nhfx0uwzec",
+          "confidence" : 1.0,
+          "label" : "Other"
+        } ],
+        "boundary" : {
+          "edges" : [ {
+            "id" : "3tu408tqgygs5rn9yaagdkgkd"
+          }, {
+            "id" : "3b3zr4wbznzkc7gf5pk47nxwc"
+          }, {
+            "id" : "em17yz7mcystukqf0tbh251tc"
+          }, {
+            "id" : "ympqbeckyg6dhnzunegddqhxa"
+          }, {
+            "id" : "z4irnxd19pf6tf09rn47us98b"
+          }, {
+            "id" : "14fmkiwek9e6rrpkwub30k5ua"
+          }, {
+            "id" : "35sztma6cn8t2tgsdw7bthiib"
+          }, {
+            "id" : "7nce1g9i9ycgu6wzr3w7iidfa"
+          }, {
+            "id" : "nypxd0k4db72ribnwiwq8igzd"
+          }, {
+            "id" : "k8qzwyzb6quzmpsbipwy31cwa"
+          } ]
+        },
+        "holes" : [ ],
+        "dimensionEstimates" : {
+          "area" : 18.022786995963315,
+          "areaIndoor" : 18.022786995963315,
+          "width" : null,
+          "depth" : null,
+          "height" : 2.4600000381469727,
+          "units" : "metric"
+        },
+        "ceiling" : {
+          "planes" : [ {
+            "measurements" : [ {
+              "bottom" : {
+                "x" : 6.695009231567383,
+                "y" : -0.09873473644256592,
+                "z" : 0.16658872766434518
+              },
+              "height" : 2.4542893767356873
+            } ]
+          } ],
+          "maxHeight" : 2.4542893767356873,
+          "minHeight" : 2.4542893767356873
+        },
+        "label" : null,
+        "keywords" : [ "indoor" ]
+      }, {
+        "id" : "19ab05tns5h6y4qm42esqqpea",
+        "layer" : {
+          "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "floor" : {
+          "id" : "pd0i1c4yq9w0y2zsb07ed23sb"
+        },
+        "classifications" : [ {
+          "id" : "byp7pz2tmt4ff47nhfx0uwzec",
+          "confidence" : 1.0,
+          "label" : "Other"
+        } ],
+        "boundary" : {
+          "edges" : [ {
+            "id" : "ntiynxznt7zc0br63ewtwyfqa"
+          }, {
+            "id" : "4ii6xsa34ps1kzuebctw0ia3c"
+          }, {
+            "id" : "uu4d16d9hghhhap3ka5tcyw0b"
+          }, {
+            "id" : "z39cw0p855drtca96d6mfrkeb"
+          }, {
+            "id" : "9c51bfexpknewdzezdu7eqgkb"
+          }, {
+            "id" : "kdck9ip4hymqw2zb8ce8rb5gb"
+          }, {
+            "id" : "zdekbrdtncmiu38war6hq3ipb"
+          }, {
+            "id" : "1re5zar8yazrtrukwx3dg1wga"
+          } ]
+        },
+        "holes" : [ ],
+        "dimensionEstimates" : {
+          "area" : 27.569227359329822,
+          "areaIndoor" : 27.569227359329822,
+          "width" : 6.014092944404249,
+          "depth" : 4.5841297062532815,
+          "height" : 2.509999990463257,
+          "units" : "metric"
+        },
+        "ceiling" : {
+          "planes" : [ {
+            "measurements" : [ {
+              "bottom" : {
+                "x" : 0.3139984905719757,
+                "y" : -2.8889944553375244,
+                "z" : 0.17298858132412764
+              },
+              "height" : 2.508912444114685
+            } ]
+          } ],
+          "maxHeight" : 2.508912444114685,
+          "minHeight" : 2.508912444114685
+        },
+        "label" : null,
+        "keywords" : [ "indoor" ]
+      }, {
+        "id" : "m8npxsuk79xy21dd09x9wtped",
+        "layer" : {
+          "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "floor" : {
+          "id" : "pd0i1c4yq9w0y2zsb07ed23sb"
+        },
+        "classifications" : [ {
+          "id" : "byp7pz2tmt4ff47nhfx0uwzec",
+          "confidence" : 1.0,
+          "label" : "Other"
+        } ],
+        "boundary" : {
+          "edges" : [ {
+            "id" : "ntiynxznt7zc0br63ewtwyfqa"
+          }, {
+            "id" : "9u8ubhw3pf9w9gkku69ua87bb"
+          }, {
+            "id" : "ympqbeckyg6dhnzunegddqhxa"
+          }, {
+            "id" : "141kzk2f5k24xaigqrgw0y1xa"
+          }, {
+            "id" : "fydyd0ia291ncd4fwpudazrxa"
+          }, {
+            "id" : "cf6m9665e9ctxhckn68zchu0d"
+          } ]
+        },
+        "holes" : [ ],
+        "dimensionEstimates" : {
+          "area" : 17.098430049388522,
+          "areaIndoor" : 17.098430049388522,
+          "width" : 5.82755033716882,
+          "depth" : 3.0945294148344007,
+          "height" : 2.509999990463257,
+          "units" : "metric"
+        },
+        "ceiling" : {
+          "planes" : [ {
+            "measurements" : [ {
+              "bottom" : {
+                "x" : 6.612009525299072,
+                "y" : -3.751244306564331,
+                "z" : 0.1664771142480621
+              },
+              "height" : 2.4959057718515396
+            } ]
+          } ],
+          "maxHeight" : 2.4959057718515396,
+          "minHeight" : 2.4959057718515396
+        },
+        "label" : null,
+        "keywords" : [ "indoor" ]
+      }, {
+        "id" : "b4qtykzcazp4iumkamm7y7h2b",
+        "layer" : {
+          "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "floor" : {
+          "id" : "pd0i1c4yq9w0y2zsb07ed23sb"
+        },
+        "classifications" : [ {
+          "id" : "byp7pz2tmt4ff47nhfx0uwzec",
+          "confidence" : 1.0,
+          "label" : "Other"
+        } ],
+        "boundary" : {
+          "edges" : [ {
+            "id" : "9tsf4myeifu8chi0xhn4kt3db"
+          }, {
+            "id" : "umi90qpf0hskek471e4nk9huc"
+          }, {
+            "id" : "wcb2t3isr622agxbbmakugd1a"
+          }, {
+            "id" : "040dst6r9smhageyyq5575uqd"
+          }, {
+            "id" : "35sztma6cn8t2tgsdw7bthiib"
+          }, {
+            "id" : "7dccm0zewqz2ihehdpi5yf57c"
+          }, {
+            "id" : "763ey4ss5pu23xge0hrcf3z7c"
+          } ]
+        },
+        "holes" : [ ],
+        "dimensionEstimates" : {
+          "area" : 12.320024053995601,
+          "areaIndoor" : 12.320024053995601,
+          "width" : 3.320306372369729,
+          "depth" : 3.897616283329872,
+          "height" : 2.5199999809265137,
+          "units" : "metric"
+        },
+        "ceiling" : {
+          "planes" : [ {
+            "measurements" : [ {
+              "bottom" : {
+                "x" : 5.71747350692749,
+                "y" : 3.626997709274292,
+                "z" : 0.1535031326869225
+              },
+              "height" : 2.5085096955299377
+            } ]
+          } ],
+          "maxHeight" : 2.5085096955299377,
+          "minHeight" : 2.5085096955299377
+        },
+        "label" : null,
+        "keywords" : [ "indoor" ]
+      }, {
+        "id" : "ediidma5zg15dufx3n0qyq21a",
+        "layer" : {
+          "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "floor" : {
+          "id" : "pd0i1c4yq9w0y2zsb07ed23sb"
+        },
+        "classifications" : [ {
+          "id" : "byp7pz2tmt4ff47nhfx0uwzec",
+          "confidence" : 1.0,
+          "label" : "Other"
+        } ],
+        "boundary" : {
+          "edges" : [ {
+            "id" : "n3ucwtpgipfd63qard00ppdzc"
+          }, {
+            "id" : "h43qzch46mmm987sq0qciia6c"
+          }, {
+            "id" : "uw2xa14hwepp9ry1ta9rki1eb"
+          }, {
+            "id" : "xcx3uiq1tq7k2snb3shs35rba"
+          }, {
+            "id" : "grge1rc13k7qqdiq7k0hg7skb"
+          }, {
+            "id" : "rhecnkc7mqipu3qmi4mhp6wsa"
+          }, {
+            "id" : "x14e7711p8ua836bgh4br4imd"
+          } ]
+        },
+        "holes" : [ ],
+        "dimensionEstimates" : {
+          "area" : 12.253256093496242,
+          "areaIndoor" : 12.253256093496242,
+          "width" : 3.3158160150411113,
+          "depth" : 3.6943608264068555,
+          "height" : 2.5199999809265137,
+          "units" : "metric"
+        },
+        "ceiling" : {
+          "planes" : [ {
+            "measurements" : [ {
+              "bottom" : {
+                "x" : 0.26702675223350525,
+                "y" : 3.7012479305267334,
+                "z" : 0.1928679830305673
+              },
+              "height" : 2.51320518553257
+            } ]
+          } ],
+          "maxHeight" : 2.51320518553257,
+          "minHeight" : 2.51320518553257
+        },
+        "label" : null,
+        "keywords" : [ "indoor" ]
+      }, {
+        "id" : "wbpb7dkfuwnikd1kq2a9hz70a",
+        "layer" : {
+          "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "floor" : {
+          "id" : "pd0i1c4yq9w0y2zsb07ed23sb"
+        },
+        "classifications" : [ {
+          "id" : "byp7pz2tmt4ff47nhfx0uwzec",
+          "confidence" : 1.0,
+          "label" : "Other"
+        } ],
+        "boundary" : {
+          "edges" : [ {
+            "id" : "aiaw1gse5u4ukufy91ektrmrb"
+          }, {
+            "id" : "9tsf4myeifu8chi0xhn4kt3db"
+          }, {
+            "id" : "fkds9bdef2a7cmx33mu49chzd"
+          }, {
+            "id" : "n3ucwtpgipfd63qard00ppdzc"
+          }, {
+            "id" : "bwe4s680iqifc0ut6297p38gb"
+          }, {
+            "id" : "14fmkiwek9e6rrpkwub30k5ua"
+          }, {
+            "id" : "2czneie8ari7smeysxhsd5d1d"
+          }, {
+            "id" : "g8ir62gnx11exhf8rqcuidbdc"
+          } ]
+        },
+        "holes" : [ ],
+        "dimensionEstimates" : {
+          "area" : 4.788406757106654,
+          "areaIndoor" : 4.788406757106654,
+          "width" : null,
+          "depth" : null,
+          "height" : 2.5199999809265137,
+          "units" : "metric"
+        },
+        "ceiling" : {
+          "planes" : [ {
+            "measurements" : [ {
+              "bottom" : {
+                "x" : 3.1559979915618896,
+                "y" : 1.2459999322891235,
+                "z" : 0.15150292214108196
+              },
+              "height" : 2.518382415175438
+            } ]
+          } ],
+          "maxHeight" : 2.518382415175438,
+          "minHeight" : 2.518382415175438
+        },
+        "label" : null,
+        "keywords" : [ "indoor" ]
+      }, {
+        "id" : "n81qfe51azs8iexnbqwspye6c",
+        "layer" : {
+          "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "floor" : {
+          "id" : "pd0i1c4yq9w0y2zsb07ed23sb"
+        },
+        "classifications" : [ {
+          "id" : "byp7pz2tmt4ff47nhfx0uwzec",
+          "confidence" : 1.0,
+          "label" : "Other"
+        } ],
+        "boundary" : {
+          "edges" : [ {
+            "id" : "aiaw1gse5u4ukufy91ektrmrb"
+          }, {
+            "id" : "uu4d16d9hghhhap3ka5tcyw0b"
+          }, {
+            "id" : "g1gft7u8s8adfisyz0ut9dp1d"
+          }, {
+            "id" : "qs8n5cqzp2wgigbfhw80u1u3a"
+          }, {
+            "id" : "x14e7711p8ua836bgh4br4imd"
+          } ]
+        },
+        "holes" : [ ],
+        "dimensionEstimates" : {
+          "area" : 4.019859375574415,
+          "areaIndoor" : 4.019859375574415,
+          "width" : 1.918724326842224,
+          "depth" : 2.094966504825941,
+          "height" : 2.509999990463257,
+          "units" : "metric"
+        },
+        "ceiling" : {
+          "planes" : [ {
+            "measurements" : [ {
+              "bottom" : {
+                "x" : -0.18400010466575623,
+                "y" : 0.6419931054115295,
+                "z" : 0.18756961210170964
+              },
+              "height" : 2.510910302400589
+            } ]
+          } ],
+          "maxHeight" : 2.510910302400589,
+          "minHeight" : 2.510910302400589
+        },
+        "label" : null,
+        "keywords" : [ "indoor" ]
+      }, {
+        "id" : "kuc0fpmsgqxff63egrxrycfud",
+        "layer" : {
+          "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "floor" : {
+          "id" : "pd0i1c4yq9w0y2zsb07ed23sb"
+        },
+        "classifications" : [ {
+          "id" : "byp7pz2tmt4ff47nhfx0uwzec",
+          "confidence" : 1.0,
+          "label" : "Other"
+        } ],
+        "boundary" : {
+          "edges" : [ {
+            "id" : "fkds9bdef2a7cmx33mu49chzd"
+          }, {
+            "id" : "040dst6r9smhageyyq5575uqd"
+          }, {
+            "id" : "7nekmbfta81hdgwwbpp838dcc"
+          }, {
+            "id" : "b6f3ugpqbitifefe0hd1rhdza"
+          }, {
+            "id" : "e92sb401ac4e8yabzmubpy07c"
+          }, {
+            "id" : "rhecnkc7mqipu3qmi4mhp6wsa"
+          } ]
+        },
+        "holes" : [ ],
+        "dimensionEstimates" : {
+          "area" : 3.458975625768722,
+          "areaIndoor" : 3.458975625768722,
+          "width" : null,
+          "depth" : null,
+          "height" : 2.5,
+          "units" : "metric"
+        },
+        "ceiling" : {
+          "planes" : [ {
+            "measurements" : [ {
+              "bottom" : {
+                "x" : 3.1379990577697754,
+                "y" : 4.577563285827637,
+                "z" : 0.15698315239602456
+              },
+              "height" : 2.519047111272812
+            } ]
+          } ],
+          "maxHeight" : 2.519047111272812,
+          "minHeight" : 2.519047111272812
+        },
+        "label" : null,
+        "keywords" : [ "indoor" ]
+      }, {
+        "id" : "3ygfq6yfyyw3hi9x7u5rm2iqa",
+        "layer" : {
+          "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "floor" : {
+          "id" : "pd0i1c4yq9w0y2zsb07ed23sb"
+        },
+        "classifications" : [ {
+          "id" : "byp7pz2tmt4ff47nhfx0uwzec",
+          "confidence" : 1.0,
+          "label" : "Other"
+        } ],
+        "boundary" : {
+          "edges" : [ {
+            "id" : "d22frbyxmh3fp3b9b4umgawma"
+          }, {
+            "id" : "4ii6xsa34ps1kzuebctw0ia3c"
+          }, {
+            "id" : "63u0qfgf2czunmk8fiyzmuzsa"
+          }, {
+            "id" : "mwne0k9rh369x4b1bi9r5yp1b"
+          }, {
+            "id" : "cg8e3wnrhxhsxfa4ucqgc71sb"
+          }, {
+            "id" : "grge1rc13k7qqdiq7k0hg7skb"
+          }, {
+            "id" : "g1gft7u8s8adfisyz0ut9dp1d"
+          } ]
+        },
+        "holes" : [ ],
+        "dimensionEstimates" : {
+          "area" : 2.6376638582263703,
+          "areaIndoor" : 2.6376638582263703,
+          "width" : 1.0399240618555439,
+          "depth" : 3.029545676839544,
+          "height" : 2.8499999046325684,
+          "units" : "metric"
+        },
+        "ceiling" : {
+          "planes" : [ {
+            "measurements" : [ {
+              "bottom" : {
+                "x" : -1.914001226425171,
+                "y" : 0.9070001840591431,
+                "z" : 0.04021917036111278
+              },
+              "height" : 2.846549741923809
+            } ]
+          } ],
+          "maxHeight" : 2.846549741923809,
+          "minHeight" : 2.846549741923809
+        },
+        "label" : null,
+        "keywords" : [ "indoor" ]
+      }, {
+        "id" : "b2kez6wsw32fm2x3ui593u3hc",
+        "layer" : {
+          "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "floor" : {
+          "id" : "pd0i1c4yq9w0y2zsb07ed23sb"
+        },
+        "classifications" : [ ],
+        "boundary" : {
+          "edges" : [ ]
+        },
+        "holes" : [ ],
+        "dimensionEstimates" : null,
+        "ceiling" : {
+          "planes" : null,
+          "maxHeight" : null,
+          "minHeight" : null
+        },
+        "label" : null,
+        "keywords" : [ ]
+      }, {
+        "id" : "peina19mpqedsku6a3huu38md",
+        "layer" : {
+          "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "floor" : {
+          "id" : "pd0i1c4yq9w0y2zsb07ed23sb"
+        },
+        "classifications" : [ {
+          "id" : "byp7pz2tmt4ff47nhfx0uwzec",
+          "confidence" : 1.0,
+          "label" : "Other"
+        } ],
+        "boundary" : {
+          "edges" : [ {
+            "id" : "z39cw0p855drtca96d6mfrkeb"
+          }, {
+            "id" : "em17yz7mcystukqf0tbh251tc"
+          }, {
+            "id" : "2czneie8ari7smeysxhsd5d1d"
+          }, {
+            "id" : "5qqkwtxm2tzturiknu9002qxb"
+          }, {
+            "id" : "qs8n5cqzp2wgigbfhw80u1u3a"
+          } ]
+        },
+        "holes" : [ ],
+        "dimensionEstimates" : {
+          "area" : 2.451589824739173,
+          "areaIndoor" : 2.451589824739173,
+          "width" : 3.1404335264183523,
+          "depth" : 0.780646450466732,
+          "height" : 2.0399999618530273,
+          "units" : "metric"
+        },
+        "ceiling" : {
+          "planes" : [ {
+            "measurements" : [ {
+              "bottom" : {
+                "x" : 3.269434928894043,
+                "y" : -0.16217195987701416,
+                "z" : 0.15748186316635504
+              },
+              "height" : 1.9637967949241952
+            }, {
+              "bottom" : {
+                "x" : 0.869437038898468,
+                "y" : -0.31217196583747864,
+                "z" : 0.15775978565216064
+              },
+              "height" : -0.07966842711149535
+            } ]
+          }, {
+            "measurements" : [ {
+              "bottom" : {
+                "x" : 3.3694348335266113,
+                "y" : -0.16217195987701416,
+                "z" : 0.1435057654294516
+              },
+              "height" : 2.0283960103988647
+            } ]
+          } ],
+          "maxHeight" : 2.0283960103988647,
+          "minHeight" : -0.07966842711149535
+        },
+        "label" : null,
+        "keywords" : [ "indoor" ]
+      }, {
+        "id" : "n2yqr30509t7i8whfdf2htwic",
+        "layer" : {
+          "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "floor" : {
+          "id" : "h0ysdfsrzyt6errbx1x8g92wc"
+        },
+        "classifications" : [ ],
+        "boundary" : {
+          "edges" : [ ]
+        },
+        "holes" : [ ],
+        "dimensionEstimates" : null,
+        "ceiling" : {
+          "planes" : null,
+          "maxHeight" : null,
+          "minHeight" : null
+        },
+        "label" : null,
+        "keywords" : [ ]
+      }, {
+        "id" : "q5n62dpd3mrc1exy2hr84132b",
+        "layer" : {
+          "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "floor" : {
+          "id" : "h0ysdfsrzyt6errbx1x8g92wc"
+        },
+        "classifications" : [ ],
+        "boundary" : {
+          "edges" : [ ]
+        },
+        "holes" : [ ],
+        "dimensionEstimates" : null,
+        "ceiling" : {
+          "planes" : null,
+          "maxHeight" : null,
+          "minHeight" : null
+        },
+        "label" : null,
+        "keywords" : [ ]
+      }, {
+        "id" : "4mpd3yxnm0wrnpak1ibnr29wc",
+        "layer" : {
+          "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "floor" : {
+          "id" : "h0ysdfsrzyt6errbx1x8g92wc"
+        },
+        "classifications" : [ {
+          "id" : "byp7pz2tmt4ff47nhfx0uwzec",
+          "confidence" : 1.0,
+          "label" : "Other"
+        } ],
+        "boundary" : {
+          "edges" : [ {
+            "id" : "8aem40sk8znzxx7bc34u6wrgb"
+          }, {
+            "id" : "k3d9ez8hmupe1ad5r0hzbn34c"
+          }, {
+            "id" : "238hqqqxdrp7czx6tp5i093hc"
+          }, {
+            "id" : "kx4a6iqc745m0iz4r526z7fdd"
+          }, {
+            "id" : "pphrayat9i4fiupp2gmwgy46b"
+          }, {
+            "id" : "3p05zfxxb0fkun4eeipkz1mnd"
+          }, {
+            "id" : "46zfcq3x3is3p7md557a5ik4b"
+          }, {
+            "id" : "9zguh9dheekw7m8345r0npz9d"
+          }, {
+            "id" : "qg8n2hk8qz287n43sui51aasd"
+          }, {
+            "id" : "q0m7qsfia1hxkusdkksd0i2xd"
+          }, {
+            "id" : "3g8z8d9ms5ysn4dsdh2678aqb"
+          }, {
+            "id" : "dsd5z0aiuk82z4e3ytxiw5cxa"
+          }, {
+            "id" : "mhu3pbg3mby21kx16d4nucqca"
+          } ]
+        },
+        "holes" : [ ],
+        "dimensionEstimates" : {
+          "area" : 20.028573358838727,
+          "areaIndoor" : 20.028573358838727,
+          "width" : 5.480368860685862,
+          "depth" : 4.08706860612482,
+          "height" : 2.2699999809265137,
+          "units" : "metric"
+        },
+        "ceiling" : {
+          "planes" : [ {
+            "measurements" : [ {
+              "bottom" : {
+                "x" : 2.9969983100891113,
+                "y" : 3.3746418952941895,
+                "z" : 2.9018420618902327
+              },
+              "height" : 2.276958703994751
+            } ]
+          }, {
+            "measurements" : [ {
+              "bottom" : {
+                "x" : 2.046999216079712,
+                "y" : 3.3746418952941895,
+                "z" : 2.8804730998535826
+              },
+              "height" : 2.25185288428462
+            }, {
+              "bottom" : {
+                "x" : 0.24699999392032623,
+                "y" : 3.3746418952941895,
+                "z" : 2.9061709669701568
+              },
+              "height" : 0.8717964849475548
+            } ]
+          } ],
+          "maxHeight" : 2.276958703994751,
+          "minHeight" : 0.8717964849475548
+        },
+        "label" : null,
+        "keywords" : [ "indoor" ]
+      }, {
+        "id" : "pcez6b4tqeep953kmm04hme9c",
+        "layer" : {
+          "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "floor" : {
+          "id" : "h0ysdfsrzyt6errbx1x8g92wc"
+        },
+        "classifications" : [ {
+          "id" : "byp7pz2tmt4ff47nhfx0uwzec",
+          "confidence" : 1.0,
+          "label" : "Other"
+        } ],
+        "boundary" : {
+          "edges" : [ {
+            "id" : "i23zafk0w8px5f40hqztysuwa"
+          }, {
+            "id" : "q4kktd1e3utzi8ecrcr0tr52a"
+          }, {
+            "id" : "p5atrnffipg3hcpnc9796tqsb"
+          }, {
+            "id" : "kekwyexz7fstft1m772k2ssna"
+          }, {
+            "id" : "2e8s6nbxb0m06b6zd6ug63nrd"
+          }, {
+            "id" : "b8599k0yx7mctd7y114ynd1xd"
+          }, {
+            "id" : "01m6hhp74ewsmfk02eenqha4a"
+          } ]
+        },
+        "holes" : [ ],
+        "dimensionEstimates" : {
+          "area" : 12.37251633687472,
+          "areaIndoor" : 12.37251633687472,
+          "width" : null,
+          "depth" : null,
+          "height" : 2.119999885559082,
+          "units" : "metric"
+        },
+        "ceiling" : {
+          "planes" : [ {
+            "measurements" : [ {
+              "bottom" : {
+                "x" : -1.065708875656128,
+                "y" : -3.1989948749542236,
+                "z" : 2.9338074391302253
+              },
+              "height" : 2.1189088821411133
+            } ]
+          }, {
+            "measurements" : [ {
+              "bottom" : {
+                "x" : -0.8157088756561279,
+                "y" : -2.19899582862854,
+                "z" : 2.9299668766682565
+              },
+              "height" : 2.1236115924051333
+            }, {
+              "bottom" : {
+                "x" : 1.5342909097671509,
+                "y" : -1.6989963054656982,
+                "z" : 2.950043440870436
+              },
+              "height" : 1.3235635265865575
+            } ]
+          } ],
+          "maxHeight" : 2.1236115924051333,
+          "minHeight" : 1.3235635265865575
+        },
+        "label" : null,
+        "keywords" : [ "indoor" ]
+      }, {
+        "id" : "tyz3uyd99x00wa88mxhmugrxa",
+        "layer" : {
+          "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "floor" : {
+          "id" : "h0ysdfsrzyt6errbx1x8g92wc"
+        },
+        "classifications" : [ {
+          "id" : "byp7pz2tmt4ff47nhfx0uwzec",
+          "confidence" : 1.0,
+          "label" : "Other"
+        } ],
+        "boundary" : {
+          "edges" : [ {
+            "id" : "c3e9bdqrbgrk58yrt29whw5td"
+          }, {
+            "id" : "kuqf0um05azwy3ueun74sbnhd"
+          }, {
+            "id" : "gman6yywrya0acfc00ip2434b"
+          }, {
+            "id" : "pmt1re7262t89ruazpxgsbdtc"
+          }, {
+            "id" : "q471g1mp9w0mffr9ne0wc7c3a"
+          }, {
+            "id" : "ixgk9q1an2duip5qzqhmiz96a"
+          }, {
+            "id" : "45zaxgmh40sdhqtkgi4r9mdxa"
+          }, {
+            "id" : "9dbxgrnsw99sgcwrycfutsc5d"
+          }, {
+            "id" : "kekwyexz7fstft1m772k2ssna"
+          }, {
+            "id" : "tp46qtddceegzud6q0cns6x2b"
+          }, {
+            "id" : "0q39az64cc78z919e02xeb1na"
+          }, {
+            "id" : "fgrnkpbb2fi42qft8453u6btb"
+          }, {
+            "id" : "ggf6pf48thezngd3bw7rn0rdb"
+          }, {
+            "id" : "y8y3d56pznhddbtx52s9zpc4d"
+          }, {
+            "id" : "3g8z8d9ms5ysn4dsdh2678aqb"
+          }, {
+            "id" : "shgxtginhb8d6mi6xbfh33f5c"
+          }, {
+            "id" : "ss92krtfcc60xc9q1k7fnbddc"
+          }, {
+            "id" : "y1et8ihutfz5pygtzzdi9748c"
+          } ]
+        },
+        "holes" : [ ],
+        "dimensionEstimates" : {
+          "area" : 11.456343056548311,
+          "areaIndoor" : 11.456343056548311,
+          "width" : null,
+          "depth" : null,
+          "height" : 2.129999876022339,
+          "units" : "metric"
+        },
+        "ceiling" : {
+          "planes" : [ {
+            "measurements" : [ {
+              "bottom" : {
+                "x" : 3.559739828109741,
+                "y" : -1.1330018043518066,
+                "z" : 2.9006853416423066
+              },
+              "height" : 2.141359567642212
+            } ]
+          } ],
+          "maxHeight" : 2.141359567642212,
+          "minHeight" : 2.141359567642212
+        },
+        "label" : null,
+        "keywords" : [ "indoor" ]
+      }, {
+        "id" : "bmpu8rc0bpgc1bruwia8kktzd",
+        "layer" : {
+          "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "floor" : {
+          "id" : "h0ysdfsrzyt6errbx1x8g92wc"
+        },
+        "classifications" : [ {
+          "id" : "byp7pz2tmt4ff47nhfx0uwzec",
+          "confidence" : 1.0,
+          "label" : "Other"
+        } ],
+        "boundary" : {
+          "edges" : [ {
+            "id" : "q471g1mp9w0mffr9ne0wc7c3a"
+          }, {
+            "id" : "76dcya6nfpd3kpsk6y3ae4bfd"
+          }, {
+            "id" : "khw4x4m6zkwy7c4peq2ieggqd"
+          }, {
+            "id" : "shh3kd71qxpyn8k2ci2w9acdc"
+          }, {
+            "id" : "y1et8ihutfz5pygtzzdi9748c"
+          }, {
+            "id" : "6hpwuxzcp01e50rc1fu59g2ub"
+          } ]
+        },
+        "holes" : [ ],
+        "dimensionEstimates" : {
+          "area" : 7.782498006623575,
+          "areaIndoor" : 7.782498006623575,
+          "width" : 3.4476215751101402,
+          "depth" : 2.649426719081242,
+          "height" : null,
+          "units" : "metric"
+        },
+        "ceiling" : {
+          "planes" : [ {
+            "measurements" : [ {
+              "bottom" : {
+                "x" : 6.933011054992676,
+                "y" : -3.0839993953704834,
+                "z" : 2.9317066600457293
+              },
+              "height" : 2.750783766806612
+            }, {
+              "bottom" : {
+                "x" : 6.183008193969727,
+                "y" : -4.383999824523926,
+                "z" : 2.952680330139393
+              },
+              "height" : 0.9006096827669472
+            } ]
+          }, {
+            "measurements" : [ {
+              "bottom" : {
+                "x" : 6.183008193969727,
+                "y" : -3.0839993953704834,
+                "z" : 2.926948602919401
+              },
+              "height" : 2.763587713241577
+            } ]
+          }, {
+            "measurements" : [ {
+              "bottom" : {
+                "x" : 6.183008193969727,
+                "y" : -2.633999824523926,
+                "z" : 2.921654240088916
+              },
+              "height" : 2.745355657675568
+            }, {
+              "bottom" : {
+                "x" : 5.733006477355957,
+                "y" : -1.7340006828308105,
+                "z" : 2.9304480246938853
+              },
+              "height" : 1.3864545608108925
+            } ]
+          } ],
+          "maxHeight" : 2.763587713241577,
+          "minHeight" : 0.9006096827669472
+        },
+        "label" : null,
+        "keywords" : [ "indoor" ]
+      }, {
+        "id" : "f97s719x9ctqkce19r6s01b5a",
+        "layer" : {
+          "id" : "aaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "floor" : {
+          "id" : "h0ysdfsrzyt6errbx1x8g92wc"
+        },
+        "classifications" : [ {
+          "id" : "byp7pz2tmt4ff47nhfx0uwzec",
+          "confidence" : 1.0,
+          "label" : "Other"
+        } ],
+        "boundary" : {
+          "edges" : [ {
+            "id" : "bx8m2qk4xufk8ik4zezyc3dqa"
+          }, {
+            "id" : "0xsrxn4ab0enckf8hh990pwwa"
+          }, {
+            "id" : "qg8n2hk8qz287n43sui51aasd"
+          }, {
+            "id" : "shgxtginhb8d6mi6xbfh33f5c"
+          } ]
+        },
+        "holes" : [ ],
+        "dimensionEstimates" : {
+          "area" : 1.3336241863418292,
+          "areaIndoor" : 1.3336241863418292,
+          "width" : 1.7303517953986702,
+          "depth" : 0.7705943903289478,
+          "height" : 2.2699999809265137,
+          "units" : "metric"
+        },
+        "ceiling" : {
+          "planes" : [ {
+            "measurements" : [ {
+              "bottom" : {
+                "x" : 2.1979992389678955,
+                "y" : 0.8630000948905945,
+                "z" : 2.917350062710856
+              },
+              "height" : 2.262606382369995
+            } ]
+          }, {
+            "measurements" : [ {
+              "bottom" : {
+                "x" : 2.047999382019043,
+                "y" : 0.8630000948905945,
+                "z" : 2.9114554664545604
+              },
+              "height" : 2.2261265931448833
+            }, {
+              "bottom" : {
+                "x" : 1.4479999542236328,
+                "y" : 0.8630000948905945,
+                "z" : 2.914586082258646
+              },
+              "height" : 1.7809872164920435
+            } ]
+          }, {
+            "measurements" : [ {
+              "bottom" : {
+                "x" : 1.3980000019073486,
+                "y" : 0.8630000948905945,
+                "z" : 2.9108043310504828
+              },
+              "height" : 1.6402634344723719
+            }, {
+              "bottom" : {
+                "x" : 1.3980000019073486,
+                "y" : 0.8630000948905945,
+                "z" : 2.926866808963381
+              },
+              "height" : 1.6242009565594735
+            } ]
+          } ],
+          "maxHeight" : 2.262606382369995,
+          "minHeight" : 1.6242009565594735
+        },
+        "label" : null,
+        "keywords" : [ "indoor" ]
+      } ]
+    }
+  }
+}

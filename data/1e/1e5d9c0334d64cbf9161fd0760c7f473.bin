@@ -1,0 +1,1437 @@
+{
+  "data" : {
+    "model" : {
+      "id" : "HomeTour001",
+      "assets" : {
+        "photos" : [ {
+          "id" : "d8HdEpLcdDF",
+          "label" : "Bedroom",
+          "classification" : "Bedroom",
+          "category" : "snapshot",
+          "height" : 4320,
+          "width" : 7680,
+          "created" : "2026-05-27T11:12:32Z",
+          "modified" : "2026-05-27T11:12:42Z",
+          "status" : "available",
+          "filename" : "Bedroom.jpg",
+          "format" : "image",
+          "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/d8HdEpLcdDF/d8HdEpLcdDF-Bedroom.jpg?t=2-ca3c462cc97309114ef868a2c35f13a680e06538-1784700620-1",
+          "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+          "type" : "photo2D",
+          "origin" : "vision",
+          "validUntil":"2099-01-01T06:10:20Z",
+          "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/d8HdEpLcdDF/d8HdEpLcdDF-Bedroom.jpg?t=2-ca3c462cc97309114ef868a2c35f13a680e06538-1784700620-1&width=200&height=140&fit=crop&disable=upscale",
+          "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/d8HdEpLcdDF/d8HdEpLcdDF-Bedroom.jpg?t=2-ca3c462cc97309114ef868a2c35f13a680e06538-1784700620-1&width=1920&height=1080&fit=crop&disable=upscale",
+          "snapshotLocation" : {
+            "viewMode" : "panorama",
+            "position" : {
+              "x" : 4.077364444732666,
+              "y" : 2.233922004699707,
+              "z" : 4.362339019775391
+            },
+            "rotation" : {
+              "x" : 0.6677283585075279,
+              "y" : 0.33488070458909347,
+              "z" : -0.2980427579150364,
+              "w" : -0.5942762743532407
+            },
+            "zoom" : 1.0,
+            "floorVisibility" : [ ],
+            "anchor" : {
+              "id" : "bgsp6squhxb8457gm1k24y24a",
+              "pano" : {
+                "id" : "bgsp6squhxb8457gm1k24y24a",
+                "placement" : "auto"
+              }
+            }
+          }
+        }, {
+          "id" : "qWXB5bqXiFM",
+          "label" : "Garage",
+          "classification" : "Garage",
+          "category" : "snapshot",
+          "height" : 4320,
+          "width" : 7680,
+          "created" : "2026-05-27T11:12:32Z",
+          "modified" : "2026-05-27T11:12:36Z",
+          "status" : "available",
+          "filename" : "Garage.jpg",
+          "format" : "image",
+          "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/qWXB5bqXiFM/qWXB5bqXiFM-Garage.jpg?t=2-5af41a4ebe8c5afacc09c806d9c02d1085d3fa75-1784700620-1",
+          "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+          "type" : "photo2D",
+          "origin" : "vision",
+          "validUntil":"2099-01-01T06:10:20Z",
+          "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/qWXB5bqXiFM/qWXB5bqXiFM-Garage.jpg?t=2-5af41a4ebe8c5afacc09c806d9c02d1085d3fa75-1784700620-1&width=200&height=140&fit=crop&disable=upscale",
+          "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/qWXB5bqXiFM/qWXB5bqXiFM-Garage.jpg?t=2-5af41a4ebe8c5afacc09c806d9c02d1085d3fa75-1784700620-1&width=1920&height=1080&fit=crop&disable=upscale",
+          "snapshotLocation" : {
+            "viewMode" : "panorama",
+            "position" : {
+              "x" : -13.26894760131836,
+              "y" : 0.5194262266159058,
+              "z" : 0.3433523178100586
+            },
+            "rotation" : {
+              "x" : 0.6746408398860675,
+              "y" : -0.2781649885942393,
+              "z" : 0.2606269904270079,
+              "w" : -0.6321057022619936
+            },
+            "zoom" : 1.0,
+            "floorVisibility" : [ ],
+            "anchor" : {
+              "id" : "merb17gynw8mi441d2kf4uwpb",
+              "pano" : {
+                "id" : "merb17gynw8mi441d2kf4uwpb",
+                "placement" : "auto"
+              }
+            }
+          }
+        }, {
+          "id" : "uSYsgvnwpQ2",
+          "label" : "Garage",
+          "classification" : "Garage",
+          "category" : "snapshot",
+          "height" : 4320,
+          "width" : 7680,
+          "created" : "2026-05-27T11:12:32Z",
+          "modified" : "2026-05-27T11:12:35Z",
+          "status" : "available",
+          "filename" : "Garage.jpg",
+          "format" : "image",
+          "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/uSYsgvnwpQ2/uSYsgvnwpQ2-Garage.jpg?t=2-9de139204c44e1586f2d86f205fb0a6a8d977c4a-1784700620-1",
+          "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+          "type" : "photo2D",
+          "origin" : "vision",
+          "validUntil":"2099-01-01T06:10:20Z",
+          "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/uSYsgvnwpQ2/uSYsgvnwpQ2-Garage.jpg?t=2-9de139204c44e1586f2d86f205fb0a6a8d977c4a-1784700620-1&width=200&height=140&fit=crop&disable=upscale",
+          "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/uSYsgvnwpQ2/uSYsgvnwpQ2-Garage.jpg?t=2-9de139204c44e1586f2d86f205fb0a6a8d977c4a-1784700620-1&width=1920&height=1080&fit=crop&disable=upscale",
+          "snapshotLocation" : {
+            "viewMode" : "panorama",
+            "position" : {
+              "x" : -13.502129554748535,
+              "y" : -2.9269096851348877,
+              "z" : 0.4629213809967041
+            },
+            "rotation" : {
+              "x" : 0.68964891112297,
+              "y" : 0.24258449189550144,
+              "z" : -0.2264025809753937,
+              "w" : -0.6436451413550293
+            },
+            "zoom" : 1.0,
+            "floorVisibility" : [ ],
+            "anchor" : {
+              "id" : "tx6k222d579pe5p66rpmy686d",
+              "pano" : {
+                "id" : "tx6k222d579pe5p66rpmy686d",
+                "placement" : "auto"
+              }
+            }
+          }
+        }, {
+          "id" : "xqLhHPgGjsq",
+          "label" : "Dollhouse View",
+          "classification" : "Dollhouse View",
+          "category" : "snapshot",
+          "height" : 4320,
+          "width" : 7680,
+          "created" : "2026-05-27T11:12:32Z",
+          "modified" : "2026-05-27T11:12:32Z",
+          "status" : "available",
+          "filename" : "Dollhouse-View.jpg",
+          "format" : "image",
+          "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/xqLhHPgGjsq/xqLhHPgGjsq-Dollhouse_View.jpg?t=2-90e8191b9b4d03b019ecffd757428f73d30d6836-1784700620-1",
+          "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+          "type" : "photo2D",
+          "origin" : "vision",
+          "validUntil":"2099-01-01T06:10:20Z",
+          "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/xqLhHPgGjsq/xqLhHPgGjsq-Dollhouse_View.jpg?t=2-90e8191b9b4d03b019ecffd757428f73d30d6836-1784700620-1&width=200&height=140&fit=crop&disable=upscale",
+          "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/xqLhHPgGjsq/xqLhHPgGjsq-Dollhouse_View.jpg?t=2-90e8191b9b4d03b019ecffd757428f73d30d6836-1784700620-1&width=1920&height=1080&fit=crop&disable=upscale",
+          "snapshotLocation" : {
+            "viewMode" : "dollhouse",
+            "position" : {
+              "x" : 33.751258850097656,
+              "y" : -28.66975975036621,
+              "z" : 28.246362686157227
+            },
+            "rotation" : {
+              "x" : 0.8267857590783922,
+              "y" : 0.3166833895493269,
+              "z" : -0.1662913614959845,
+              "w" : -0.43414758262240327
+            },
+            "zoom" : 1.0,
+            "floorVisibility" : [ ],
+            "anchor" : null
+          }
+        }, {
+          "id" : "ya97K92PwhV",
+          "label" : "Bedroom",
+          "classification" : "Bedroom",
+          "category" : "snapshot",
+          "height" : 4320,
+          "width" : 7680,
+          "created" : "2026-05-27T11:12:32Z",
+          "modified" : "2026-05-27T11:12:41Z",
+          "status" : "available",
+          "filename" : "Bedroom.jpg",
+          "format" : "image",
+          "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/ya97K92PwhV/ya97K92PwhV-Bedroom.jpg?t=2-5d45ca0c1a1b72ba5c3b2b57354ffbada6402a10-1784700620-1",
+          "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+          "type" : "photo2D",
+          "origin" : "vision",
+          "validUntil":"2099-01-01T06:10:20Z",
+          "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/ya97K92PwhV/ya97K92PwhV-Bedroom.jpg?t=2-5d45ca0c1a1b72ba5c3b2b57354ffbada6402a10-1784700620-1&width=200&height=140&fit=crop&disable=upscale",
+          "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/ya97K92PwhV/ya97K92PwhV-Bedroom.jpg?t=2-5d45ca0c1a1b72ba5c3b2b57354ffbada6402a10-1784700620-1&width=1920&height=1080&fit=crop&disable=upscale",
+          "snapshotLocation" : {
+            "viewMode" : "panorama",
+            "position" : {
+              "x" : 6.886904239654541,
+              "y" : 4.97476863861084,
+              "z" : 1.602494478225708
+            },
+            "rotation" : {
+              "x" : 0.3110527222325711,
+              "y" : 0.6754585995287593,
+              "z" : -0.607283737460154,
+              "w" : -0.2796577574309508
+            },
+            "zoom" : 1.0,
+            "floorVisibility" : [ ],
+            "anchor" : {
+              "id" : "2urqaxqdyqnhr461hm8q0bztc",
+              "pano" : {
+                "id" : "2urqaxqdyqnhr461hm8q0bztc",
+                "placement" : "auto"
+              }
+            }
+          }
+        }, {
+          "id" : "EacHzDhDZ2j",
+          "label" : "Balcony",
+          "classification" : "balcony",
+          "category" : "snapshot",
+          "height" : 4320,
+          "width" : 7680,
+          "created" : "2026-05-27T11:12:32Z",
+          "modified" : "2026-05-27T11:12:33Z",
+          "status" : "available",
+          "filename" : "Balcony.jpg",
+          "format" : "image",
+          "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/EacHzDhDZ2j/EacHzDhDZ2j-Balcony.jpg?t=2-d6c63ea854d7a848cc4c7c0e2692ca1d741e000b-1784700620-1",
+          "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+          "type" : "photo2D",
+          "origin" : "vision",
+          "validUntil":"2099-01-01T06:10:20Z",
+          "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/EacHzDhDZ2j/EacHzDhDZ2j-Balcony.jpg?t=2-d6c63ea854d7a848cc4c7c0e2692ca1d741e000b-1784700620-1&width=200&height=140&fit=crop&disable=upscale",
+          "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/EacHzDhDZ2j/EacHzDhDZ2j-Balcony.jpg?t=2-d6c63ea854d7a848cc4c7c0e2692ca1d741e000b-1784700620-1&width=1920&height=1080&fit=crop&disable=upscale",
+          "snapshotLocation" : {
+            "viewMode" : "panorama",
+            "position" : {
+              "x" : 13.977096557617188,
+              "y" : -1.108195424079895,
+              "z" : -0.7425304055213928
+            },
+            "rotation" : {
+              "x" : 0.7258686731613596,
+              "y" : 0.08980073817613185,
+              "z" : -0.08372854289461218,
+              "w" : -0.6767865763395172
+            },
+            "zoom" : 1.0,
+            "floorVisibility" : [ ],
+            "anchor" : {
+              "id" : "n0ymumn8189c7x7earh6eibwc",
+              "pano" : {
+                "id" : "n0ymumn8189c7x7earh6eibwc",
+                "placement" : "auto"
+              }
+            }
+          }
+        }, {
+          "id" : "KyBH9gNLhrK",
+          "label" : "Staircase",
+          "classification" : "Staircase",
+          "category" : "snapshot",
+          "height" : 4320,
+          "width" : 7680,
+          "created" : "2026-05-27T11:12:32Z",
+          "modified" : "2026-05-27T11:12:36Z",
+          "status" : "available",
+          "filename" : "Staircase.jpg",
+          "format" : "image",
+          "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/KyBH9gNLhrK/KyBH9gNLhrK-Staircase.jpg?t=2-d2b52c1c19a07b432fc42775ab0923ce6823c095-1784700620-1",
+          "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+          "type" : "photo2D",
+          "origin" : "vision",
+          "validUntil":"2099-01-01T06:10:20Z",
+          "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/KyBH9gNLhrK/KyBH9gNLhrK-Staircase.jpg?t=2-d2b52c1c19a07b432fc42775ab0923ce6823c095-1784700620-1&width=200&height=140&fit=crop&disable=upscale",
+          "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/KyBH9gNLhrK/KyBH9gNLhrK-Staircase.jpg?t=2-d2b52c1c19a07b432fc42775ab0923ce6823c095-1784700620-1&width=1920&height=1080&fit=crop&disable=upscale",
+          "snapshotLocation" : {
+            "viewMode" : "panorama",
+            "position" : {
+              "x" : -8.562923431396484,
+              "y" : 7.3717522621154785,
+              "z" : 0.04600358009338379
+            },
+            "rotation" : {
+              "x" : 0.684553377429058,
+              "y" : -0.27064974735372527,
+              "z" : 0.24886226964931882,
+              "w" : -0.629446627975685
+            },
+            "zoom" : 1.0,
+            "floorVisibility" : [ ],
+            "anchor" : {
+              "id" : "ixcsbuuq1a1xa6ths8syn1wcd",
+              "pano" : {
+                "id" : "ixcsbuuq1a1xa6ths8syn1wcd",
+                "placement" : "auto"
+              }
+            }
+          }
+        }, {
+          "id" : "K8HxBw2ejEW",
+          "label" : "Staircase",
+          "classification" : "Staircase",
+          "category" : "snapshot",
+          "height" : 4320,
+          "width" : 7680,
+          "created" : "2026-05-27T11:12:32Z",
+          "modified" : "2026-05-27T11:12:39Z",
+          "status" : "available",
+          "filename" : "Staircase.jpg",
+          "format" : "image",
+          "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/K8HxBw2ejEW/K8HxBw2ejEW-Staircase.jpg?t=2-a8abc3fbbde8bbdc37819213cc6abbfda0948bd8-1784700620-1",
+          "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+          "type" : "photo2D",
+          "origin" : "vision",
+          "validUntil":"2099-01-01T06:10:20Z",
+          "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/K8HxBw2ejEW/K8HxBw2ejEW-Staircase.jpg?t=2-a8abc3fbbde8bbdc37819213cc6abbfda0948bd8-1784700620-1&width=200&height=140&fit=crop&disable=upscale",
+          "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/K8HxBw2ejEW/K8HxBw2ejEW-Staircase.jpg?t=2-a8abc3fbbde8bbdc37819213cc6abbfda0948bd8-1784700620-1&width=1920&height=1080&fit=crop&disable=upscale",
+          "snapshotLocation" : {
+            "viewMode" : "panorama",
+            "position" : {
+              "x" : 18.874500274658203,
+              "y" : 4.335540771484375,
+              "z" : -0.9772589206695557
+            },
+            "rotation" : {
+              "x" : 0.30443577404866234,
+              "y" : 0.6626818834603044,
+              "z" : -0.621758695325522,
+              "w" : -0.28563569250888793
+            },
+            "zoom" : 1.0,
+            "floorVisibility" : [ ],
+            "anchor" : {
+              "id" : "ai8rie1e7219zxiif87g8z8hd",
+              "pano" : {
+                "id" : "ai8rie1e7219zxiif87g8z8hd",
+                "placement" : "auto"
+              }
+            }
+          }
+        }, {
+          "id" : "TakJracYHsD",
+          "label" : "Garage",
+          "classification" : "Garage",
+          "category" : "snapshot",
+          "height" : 4320,
+          "width" : 7680,
+          "created" : "2026-05-27T11:12:32Z",
+          "modified" : "2026-05-27T11:12:34Z",
+          "status" : "available",
+          "filename" : "Garage.jpg",
+          "format" : "image",
+          "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/TakJracYHsD/TakJracYHsD-Garage.jpg?t=2-0fd4d51f1548eed6cdd70802a0aa014757e1aca6-1784700620-1",
+          "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+          "type" : "photo2D",
+          "origin" : "vision",
+          "validUntil":"2099-01-01T06:10:20Z",
+          "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/TakJracYHsD/TakJracYHsD-Garage.jpg?t=2-0fd4d51f1548eed6cdd70802a0aa014757e1aca6-1784700620-1&width=200&height=140&fit=crop&disable=upscale",
+          "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/TakJracYHsD/TakJracYHsD-Garage.jpg?t=2-0fd4d51f1548eed6cdd70802a0aa014757e1aca6-1784700620-1&width=1920&height=1080&fit=crop&disable=upscale",
+          "snapshotLocation" : {
+            "viewMode" : "panorama",
+            "position" : {
+              "x" : -8.562923431396484,
+              "y" : 7.3717522621154785,
+              "z" : 0.04600358009338379
+            },
+            "rotation" : {
+              "x" : 0.5197053488523841,
+              "y" : 0.5197052341630801,
+              "z" : -0.4794855015862823,
+              "w" : -0.4794855015862822
+            },
+            "zoom" : 1.0,
+            "floorVisibility" : [ ],
+            "anchor" : {
+              "id" : "ixcsbuuq1a1xa6ths8syn1wcd",
+              "pano" : {
+                "id" : "ixcsbuuq1a1xa6ths8syn1wcd",
+                "placement" : "auto"
+              }
+            }
+          }
+        }, {
+          "id" : "cLKFdjz4dg7",
+          "label" : "Living Room",
+          "classification" : "Living Room",
+          "category" : "snapshot",
+          "height" : 4320,
+          "width" : 7680,
+          "created" : "2026-05-27T11:12:32Z",
+          "modified" : "2026-05-27T11:12:43Z",
+          "status" : "available",
+          "filename" : "Living-Room.jpg",
+          "format" : "image",
+          "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/cLKFdjz4dg7/cLKFdjz4dg7-Living_Room.jpg?t=2-785c10ca3441696b2ff00dce0f7057ac80dd5c28-1784700620-1",
+          "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+          "type" : "photo2D",
+          "origin" : "vision",
+          "validUntil":"2099-01-01T06:10:20Z",
+          "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/cLKFdjz4dg7/cLKFdjz4dg7-Living_Room.jpg?t=2-785c10ca3441696b2ff00dce0f7057ac80dd5c28-1784700620-1&width=200&height=140&fit=crop&disable=upscale",
+          "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/cLKFdjz4dg7/cLKFdjz4dg7-Living_Room.jpg?t=2-785c10ca3441696b2ff00dce0f7057ac80dd5c28-1784700620-1&width=1920&height=1080&fit=crop&disable=upscale",
+          "snapshotLocation" : {
+            "viewMode" : "panorama",
+            "position" : {
+              "x" : 5.146439552307129,
+              "y" : -2.365666627883911,
+              "z" : 1.5886125564575195
+            },
+            "rotation" : {
+              "x" : -0.054798720747919936,
+              "y" : 0.7414407285947847,
+              "z" : -0.6669579472719768,
+              "w" : 0.04929381387669748
+            },
+            "zoom" : 1.0,
+            "floorVisibility" : [ ],
+            "anchor" : {
+              "id" : "5ww8rfhhzagruet22zf1yma1d",
+              "pano" : {
+                "id" : "5ww8rfhhzagruet22zf1yma1d",
+                "placement" : "auto"
+              }
+            }
+          }
+        }, {
+          "id" : "dTp1MaGQrZQ",
+          "label" : "Bedroom",
+          "classification" : "Bedroom",
+          "category" : "snapshot",
+          "height" : 4320,
+          "width" : 7680,
+          "created" : "2026-05-27T11:12:32Z",
+          "modified" : "2026-05-27T11:12:40Z",
+          "status" : "available",
+          "filename" : "Bedroom.jpg",
+          "format" : "image",
+          "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/dTp1MaGQrZQ/dTp1MaGQrZQ-Bedroom.jpg?t=2-142df632a6ae75a8a1720d893f5c8ebe7799b413-1784700620-1",
+          "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+          "type" : "photo2D",
+          "origin" : "vision",
+          "validUntil":"2099-01-01T06:10:20Z",
+          "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/dTp1MaGQrZQ/dTp1MaGQrZQ-Bedroom.jpg?t=2-142df632a6ae75a8a1720d893f5c8ebe7799b413-1784700620-1&width=200&height=140&fit=crop&disable=upscale",
+          "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/dTp1MaGQrZQ/dTp1MaGQrZQ-Bedroom.jpg?t=2-142df632a6ae75a8a1720d893f5c8ebe7799b413-1784700620-1&width=1920&height=1080&fit=crop&disable=upscale",
+          "snapshotLocation" : {
+            "viewMode" : "panorama",
+            "position" : {
+              "x" : 1.47355318069458,
+              "y" : 2.163408041000366,
+              "z" : 1.6253559589385986
+            },
+            "rotation" : {
+              "x" : 0.7009339845512219,
+              "y" : 0.24849467386606916,
+              "z" : -0.22338673308234314,
+              "w" : -0.6301113000780305
+            },
+            "zoom" : 1.0,
+            "floorVisibility" : [ ],
+            "anchor" : {
+              "id" : "t5zyxpcty34p6hsne0n3a9eyc",
+              "pano" : {
+                "id" : "t5zyxpcty34p6hsne0n3a9eyc",
+                "placement" : "auto"
+              }
+            }
+          }
+        }, {
+          "id" : "q9DH1ZQgNDV",
+          "label" : "Utility",
+          "classification" : "utility",
+          "category" : "snapshot",
+          "height" : 4320,
+          "width" : 7680,
+          "created" : "2026-05-27T11:12:32Z",
+          "modified" : "2026-05-27T11:12:34Z",
+          "status" : "available",
+          "filename" : "Utility.jpg",
+          "format" : "image",
+          "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/q9DH1ZQgNDV/q9DH1ZQgNDV-Utility.jpg?t=2-8f5ceaf4d4f585788cef4d6e242c23fcf83d6b7d-1784700620-1",
+          "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+          "type" : "photo2D",
+          "origin" : "vision",
+          "validUntil":"2099-01-01T06:10:20Z",
+          "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/q9DH1ZQgNDV/q9DH1ZQgNDV-Utility.jpg?t=2-8f5ceaf4d4f585788cef4d6e242c23fcf83d6b7d-1784700620-1&width=200&height=140&fit=crop&disable=upscale",
+          "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/q9DH1ZQgNDV/q9DH1ZQgNDV-Utility.jpg?t=2-8f5ceaf4d4f585788cef4d6e242c23fcf83d6b7d-1784700620-1&width=1920&height=1080&fit=crop&disable=upscale",
+          "snapshotLocation" : {
+            "viewMode" : "panorama",
+            "position" : {
+              "x" : 2.097252130508423,
+              "y" : 1.3456823825836182,
+              "z" : -0.8444671630859375
+            },
+            "rotation" : {
+              "x" : 0.6852726183974848,
+              "y" : -0.29578067872782354,
+              "z" : 0.2637360417897492,
+              "w" : -0.6110306448864983
+            },
+            "zoom" : 1.0,
+            "floorVisibility" : [ ],
+            "anchor" : {
+              "id" : "r7k7u7gtfpaf1w9up993b0rpd",
+              "pano" : {
+                "id" : "r7k7u7gtfpaf1w9up993b0rpd",
+                "placement" : "auto"
+              }
+            }
+          }
+        }, {
+          "id" : "FfU16THWsGp",
+          "label" : "Living Room",
+          "classification" : "Living Room",
+          "category" : "snapshot",
+          "height" : 4320,
+          "width" : 7680,
+          "created" : "2026-05-27T11:12:32Z",
+          "modified" : "2026-05-27T11:12:44Z",
+          "status" : "available",
+          "filename" : "Living-Room.jpg",
+          "format" : "image",
+          "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/FfU16THWsGp/FfU16THWsGp-Living_Room.jpg?t=2-8ce3bf50229f9986af83bde20f72e7593000bb36-1784700620-1",
+          "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+          "type" : "photo2D",
+          "origin" : "vision",
+          "validUntil":"2099-01-01T06:10:20Z",
+          "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/FfU16THWsGp/FfU16THWsGp-Living_Room.jpg?t=2-8ce3bf50229f9986af83bde20f72e7593000bb36-1784700620-1&width=200&height=140&fit=crop&disable=upscale",
+          "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/FfU16THWsGp/FfU16THWsGp-Living_Room.jpg?t=2-8ce3bf50229f9986af83bde20f72e7593000bb36-1784700620-1&width=1920&height=1080&fit=crop&disable=upscale",
+          "snapshotLocation" : {
+            "viewMode" : "panorama",
+            "position" : {
+              "x" : 0.293438196182251,
+              "y" : -4.585690021514893,
+              "z" : 1.6155929565429688
+            },
+            "rotation" : {
+              "x" : 0.7354232327615691,
+              "y" : 0.07766166818546562,
+              "z" : -0.07069171015697755,
+              "w" : -0.6694206304868582
+            },
+            "zoom" : 1.0,
+            "floorVisibility" : [ ],
+            "anchor" : {
+              "id" : "h0ipf939nk0hbr7i8x5cwy1sd",
+              "pano" : {
+                "id" : "h0ipf939nk0hbr7i8x5cwy1sd",
+                "placement" : "auto"
+              }
+            }
+          }
+        }, {
+          "id" : "GPZQKa57PC1",
+          "label" : "Bedroom",
+          "classification" : "Bedroom",
+          "category" : "snapshot",
+          "height" : 4320,
+          "width" : 7680,
+          "created" : "2026-05-27T11:12:32Z",
+          "modified" : "2026-05-27T11:12:41Z",
+          "status" : "available",
+          "filename" : "Bedroom.jpg",
+          "format" : "image",
+          "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/GPZQKa57PC1/GPZQKa57PC1-Bedroom.jpg?t=2-49b91d7f383ba61d2682d7cccfec90b6632a8175-1784700620-1",
+          "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+          "type" : "photo2D",
+          "origin" : "vision",
+          "validUntil":"2099-01-01T06:10:20Z",
+          "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/GPZQKa57PC1/GPZQKa57PC1-Bedroom.jpg?t=2-49b91d7f383ba61d2682d7cccfec90b6632a8175-1784700620-1&width=200&height=140&fit=crop&disable=upscale",
+          "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/GPZQKa57PC1/GPZQKa57PC1-Bedroom.jpg?t=2-49b91d7f383ba61d2682d7cccfec90b6632a8175-1784700620-1&width=1920&height=1080&fit=crop&disable=upscale",
+          "snapshotLocation" : {
+            "viewMode" : "panorama",
+            "position" : {
+              "x" : 4.634960651397705,
+              "y" : 2.1412012577056885,
+              "z" : 1.6055727005004883
+            },
+            "rotation" : {
+              "x" : 0.6977424593948214,
+              "y" : -0.258518100785891,
+              "z" : 0.2321069139709591,
+              "w" : -0.6264584633823866
+            },
+            "zoom" : 1.0,
+            "floorVisibility" : [ ],
+            "anchor" : {
+              "id" : "u9s2yfrrf0qreqz5qwqki30sc",
+              "pano" : {
+                "id" : "u9s2yfrrf0qreqz5qwqki30sc",
+                "placement" : "auto"
+              }
+            }
+          }
+        }, {
+          "id" : "ZfA1qHKuF9C",
+          "label" : "Garage",
+          "classification" : "Garage",
+          "category" : "snapshot",
+          "height" : 4320,
+          "width" : 7680,
+          "created" : "2026-05-27T11:12:32Z",
+          "modified" : "2026-05-27T11:12:36Z",
+          "status" : "available",
+          "filename" : "Garage.jpg",
+          "format" : "image",
+          "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/ZfA1qHKuF9C/ZfA1qHKuF9C-Garage.jpg?t=2-2a410f9b65d686f70e5921826623063c2f29923e-1784700620-1",
+          "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+          "type" : "photo2D",
+          "origin" : "vision",
+          "validUntil":"2099-01-01T06:10:20Z",
+          "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/ZfA1qHKuF9C/ZfA1qHKuF9C-Garage.jpg?t=2-2a410f9b65d686f70e5921826623063c2f29923e-1784700620-1&width=200&height=140&fit=crop&disable=upscale",
+          "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/ZfA1qHKuF9C/ZfA1qHKuF9C-Garage.jpg?t=2-2a410f9b65d686f70e5921826623063c2f29923e-1784700620-1&width=1920&height=1080&fit=crop&disable=upscale",
+          "snapshotLocation" : {
+            "viewMode" : "panorama",
+            "position" : {
+              "x" : -13.502129554748535,
+              "y" : -2.9269096851348877,
+              "z" : 0.4629213809967041
+            },
+            "rotation" : {
+              "x" : -0.30940909835217706,
+              "y" : 0.6633265624727123,
+              "z" : -0.6174963304054062,
+              "w" : 0.28803158443994764
+            },
+            "zoom" : 1.0,
+            "floorVisibility" : [ ],
+            "anchor" : {
+              "id" : "tx6k222d579pe5p66rpmy686d",
+              "pano" : {
+                "id" : "tx6k222d579pe5p66rpmy686d",
+                "placement" : "auto"
+              }
+            }
+          }
+        }, {
+          "id" : "9nCY3JUURrZ",
+          "label" : "Living Room",
+          "classification" : "Living Room",
+          "category" : "snapshot",
+          "height" : 4320,
+          "width" : 7680,
+          "created" : "2026-05-27T11:12:32Z",
+          "modified" : "2026-05-27T11:12:43Z",
+          "status" : "available",
+          "filename" : "Living-Room.jpg",
+          "format" : "image",
+          "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/9nCY3JUURrZ/9nCY3JUURrZ-Living_Room.jpg?t=2-6746398cbddc2915eb31c9df691b1f6e6a0e3150-1784700620-1",
+          "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+          "type" : "photo2D",
+          "origin" : "vision",
+          "validUntil":"2099-01-01T06:10:20Z",
+          "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/9nCY3JUURrZ/9nCY3JUURrZ-Living_Room.jpg?t=2-6746398cbddc2915eb31c9df691b1f6e6a0e3150-1784700620-1&width=200&height=140&fit=crop&disable=upscale",
+          "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/9nCY3JUURrZ/9nCY3JUURrZ-Living_Room.jpg?t=2-6746398cbddc2915eb31c9df691b1f6e6a0e3150-1784700620-1&width=1920&height=1080&fit=crop&disable=upscale",
+          "snapshotLocation" : {
+            "viewMode" : "panorama",
+            "position" : {
+              "x" : -0.32227057218551636,
+              "y" : -1.1050108671188354,
+              "z" : 1.6208159923553467
+            },
+            "rotation" : {
+              "x" : -0.3348092284779306,
+              "y" : 0.6603602257887755,
+              "z" : -0.5995263846367491,
+              "w" : 0.30396588201697805
+            },
+            "zoom" : 1.0,
+            "floorVisibility" : [ ],
+            "anchor" : {
+              "id" : "i1u5f9zw855p5b9r2nhwtqfha",
+              "pano" : {
+                "id" : "i1u5f9zw855p5b9r2nhwtqfha",
+                "placement" : "auto"
+              }
+            }
+          }
+        }, {
+          "id" : "mgSszh6wwP7",
+          "label" : "Kitchen",
+          "classification" : "Kitchen",
+          "category" : "snapshot",
+          "height" : 4320,
+          "width" : 7680,
+          "created" : "2026-05-27T11:12:32Z",
+          "modified" : "2026-05-27T11:12:42Z",
+          "status" : "available",
+          "filename" : "Kitchen.jpg",
+          "format" : "image",
+          "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/mgSszh6wwP7/mgSszh6wwP7-Kitchen.jpg?t=2-d572cc942348f9593fb3d322f3847d9a1eb297d7-1784700620-1",
+          "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+          "type" : "photo2D",
+          "origin" : "vision",
+          "validUntil":"2099-01-01T06:10:20Z",
+          "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/mgSszh6wwP7/mgSszh6wwP7-Kitchen.jpg?t=2-d572cc942348f9593fb3d322f3847d9a1eb297d7-1784700620-1&width=200&height=140&fit=crop&disable=upscale",
+          "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/mgSszh6wwP7/mgSszh6wwP7-Kitchen.jpg?t=2-d572cc942348f9593fb3d322f3847d9a1eb297d7-1784700620-1&width=1920&height=1080&fit=crop&disable=upscale",
+          "snapshotLocation" : {
+            "viewMode" : "panorama",
+            "position" : {
+              "x" : 5.0927863121032715,
+              "y" : -0.8829191327095032,
+              "z" : 1.6053884029388428
+            },
+            "rotation" : {
+              "x" : 0.6067970472138869,
+              "y" : -0.4455607379895074,
+              "z" : 0.389583632280246,
+              "w" : -0.5305635462396755
+            },
+            "zoom" : 1.0,
+            "floorVisibility" : [ ],
+            "anchor" : {
+              "id" : "se42q3dsref4xr4bspn8zzmea",
+              "pano" : {
+                "id" : "se42q3dsref4xr4bspn8zzmea",
+                "placement" : "auto"
+              }
+            }
+          }
+        }, {
+          "id" : "oE4LjTmaEnN",
+          "label" : "Bedroom",
+          "classification" : "Bedroom",
+          "category" : "snapshot",
+          "height" : 4320,
+          "width" : 7680,
+          "created" : "2026-05-27T11:12:32Z",
+          "modified" : "2026-05-27T11:12:39Z",
+          "status" : "available",
+          "filename" : "Bedroom.jpg",
+          "format" : "image",
+          "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/oE4LjTmaEnN/oE4LjTmaEnN-Bedroom.jpg?t=2-4d11c5bee9490ea2623cd9486b6b20174d9a6513-1784700620-1",
+          "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+          "type" : "photo2D",
+          "origin" : "vision",
+          "validUntil":"2099-01-01T06:10:20Z",
+          "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/oE4LjTmaEnN/oE4LjTmaEnN-Bedroom.jpg?t=2-4d11c5bee9490ea2623cd9486b6b20174d9a6513-1784700620-1&width=200&height=140&fit=crop&disable=upscale",
+          "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/oE4LjTmaEnN/oE4LjTmaEnN-Bedroom.jpg?t=2-4d11c5bee9490ea2623cd9486b6b20174d9a6513-1784700620-1&width=1920&height=1080&fit=crop&disable=upscale",
+          "snapshotLocation" : {
+            "viewMode" : "panorama",
+            "position" : {
+              "x" : -1.2064826488494873,
+              "y" : -2.9138875007629395,
+              "z" : 4.385746479034424
+            },
+            "rotation" : {
+              "x" : 0.5374387944659844,
+              "y" : -0.5374386696978692,
+              "z" : 0.4595210234012749,
+              "w" : -0.4595210234012748
+            },
+            "zoom" : 1.0,
+            "floorVisibility" : [ ],
+            "anchor" : {
+              "id" : "p3gmib3iz7qcu9gmhu0epxkcc",
+              "pano" : {
+                "id" : "p3gmib3iz7qcu9gmhu0epxkcc",
+                "placement" : "auto"
+              }
+            }
+          }
+        }, {
+          "id" : "sgZQpDFZMki",
+          "label" : "Staircase",
+          "classification" : "Staircase",
+          "category" : "snapshot",
+          "height" : 4320,
+          "width" : 7680,
+          "created" : "2026-05-27T11:12:32Z",
+          "modified" : "2026-05-27T11:12:38Z",
+          "status" : "available",
+          "filename" : "Staircase.jpg",
+          "format" : "image",
+          "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/sgZQpDFZMki/sgZQpDFZMki-Staircase.jpg?t=2-df068c4b21bd8df3d21588c840485616c8d7a159-1784700620-1",
+          "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+          "type" : "photo2D",
+          "origin" : "vision",
+          "validUntil":"2099-01-01T06:10:20Z",
+          "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/sgZQpDFZMki/sgZQpDFZMki-Staircase.jpg?t=2-df068c4b21bd8df3d21588c840485616c8d7a159-1784700620-1&width=200&height=140&fit=crop&disable=upscale",
+          "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/sgZQpDFZMki/sgZQpDFZMki-Staircase.jpg?t=2-df068c4b21bd8df3d21588c840485616c8d7a159-1784700620-1&width=1920&height=1080&fit=crop&disable=upscale",
+          "snapshotLocation" : {
+            "viewMode" : "panorama",
+            "position" : {
+              "x" : -8.562923431396484,
+              "y" : 7.3717522621154785,
+              "z" : 0.04600358009338379
+            },
+            "rotation" : {
+              "x" : 2.956216873501845E-18,
+              "y" : 0.730833890502207,
+              "z" : -0.6825553068398659,
+              "w" : 2.9562078870219786E-18
+            },
+            "zoom" : 1.0,
+            "floorVisibility" : [ ],
+            "anchor" : {
+              "id" : "ixcsbuuq1a1xa6ths8syn1wcd",
+              "pano" : {
+                "id" : "ixcsbuuq1a1xa6ths8syn1wcd",
+                "placement" : "auto"
+              }
+            }
+          }
+        }, {
+          "id" : "KYRRXbKPp97",
+          "label" : "05.27.2026_09.25.59",
+          "classification" : null,
+          "category" : "snapshot",
+          "height" : 1707,
+          "width" : 3034,
+          "created" : "2026-05-27T16:26:00Z",
+          "modified" : "2026-05-27T16:26:00Z",
+          "status" : "available",
+          "filename" : "05272026_092559.jpg",
+          "format" : "image",
+          "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/KYRRXbKPp97/05.27.2026_09.25.59.jpg?t=2-e54e18534035bed152428d1051db8dbe3794b0e9-1784700620-1",
+          "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+          "type" : "photo2D",
+          "origin" : "user",
+          "validUntil":"2099-01-01T06:10:20Z",
+          "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/KYRRXbKPp97/05.27.2026_09.25.59.jpg?t=2-e54e18534035bed152428d1051db8dbe3794b0e9-1784700620-1&width=200&height=140&fit=crop&disable=upscale",
+          "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/KYRRXbKPp97/05.27.2026_09.25.59.jpg?t=2-e54e18534035bed152428d1051db8dbe3794b0e9-1784700620-1&width=1920&height=1080&fit=crop&disable=upscale",
+          "snapshotLocation" : {
+            "viewMode" : "panorama",
+            "position" : {
+              "x" : -13.26894760131836,
+              "y" : 0.5194262266159058,
+              "z" : 0.3433523178100586
+            },
+            "rotation" : {
+              "x" : -0.4577596681416079,
+              "y" : 0.5039387685830997,
+              "z" : -0.5421748143358892,
+              "w" : 0.4924919029011133
+            },
+            "zoom" : 1.0,
+            "floorVisibility" : [ {
+              "id" : "pd0i1c4yq9w0y2zsb07ed23sb",
+              "meshId" : 1,
+              "sequence" : 1
+            } ],
+            "anchor" : {
+              "id" : "merb17gynw8mi441d2kf4uwpb",
+              "pano" : {
+                "id" : "merb17gynw8mi441d2kf4uwpb",
+                "placement" : "auto"
+              }
+            }
+          }
+        }, {
+          "id" : "QQBzzJYFPQy",
+          "label" : "Bedroom",
+          "classification" : "Bedroom",
+          "category" : "snapshot",
+          "height" : 4320,
+          "width" : 7680,
+          "created" : "2026-05-27T11:12:32Z",
+          "modified" : "2026-05-27T11:12:42Z",
+          "status" : "available",
+          "filename" : "Bedroom.jpg",
+          "format" : "image",
+          "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/QQBzzJYFPQy/QQBzzJYFPQy-Bedroom.jpg?t=2-12083eedab7accea8918128383a3bdda92ebd6ff-1784700620-1",
+          "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+          "type" : "photo2D",
+          "origin" : "vision",
+          "validUntil":"2099-01-01T06:10:20Z",
+          "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/QQBzzJYFPQy/QQBzzJYFPQy-Bedroom.jpg?t=2-12083eedab7accea8918128383a3bdda92ebd6ff-1784700620-1&width=200&height=140&fit=crop&disable=upscale",
+          "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/QQBzzJYFPQy/QQBzzJYFPQy-Bedroom.jpg?t=2-12083eedab7accea8918128383a3bdda92ebd6ff-1784700620-1&width=1920&height=1080&fit=crop&disable=upscale",
+          "snapshotLocation" : {
+            "viewMode" : "panorama",
+            "position" : {
+              "x" : 3.181058168411255,
+              "y" : 3.1964924335479736,
+              "z" : 4.36168909072876
+            },
+            "rotation" : {
+              "x" : 0.6362842411203085,
+              "y" : -0.41117797341126683,
+              "z" : 0.35427896373405954,
+              "w" : -0.5482348623023301
+            },
+            "zoom" : 1.0,
+            "floorVisibility" : [ ],
+            "anchor" : {
+              "id" : "7cb4shzwsu7ymat3uf35275wb",
+              "pano" : {
+                "id" : "7cb4shzwsu7ymat3uf35275wb",
+                "placement" : "auto"
+              }
+            }
+          }
+        }, {
+          "id" : "2oVoHeHi6s3",
+          "label" : "Living Room",
+          "classification" : "Living Room",
+          "category" : "snapshot",
+          "height" : 4320,
+          "width" : 7680,
+          "created" : "2026-05-27T11:12:32Z",
+          "modified" : "2026-05-27T11:12:43Z",
+          "status" : "available",
+          "filename" : "Living-Room.jpg",
+          "format" : "image",
+          "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/2oVoHeHi6s3/2oVoHeHi6s3-Living_Room.jpg?t=2-7afb6a177e3469a87659745ad4bb7db06216c862-1784700620-1",
+          "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+          "type" : "photo2D",
+          "origin" : "vision",
+          "validUntil":"2099-01-01T06:10:20Z",
+          "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/2oVoHeHi6s3/2oVoHeHi6s3-Living_Room.jpg?t=2-7afb6a177e3469a87659745ad4bb7db06216c862-1784700620-1&width=200&height=140&fit=crop&disable=upscale",
+          "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/2oVoHeHi6s3/2oVoHeHi6s3-Living_Room.jpg?t=2-7afb6a177e3469a87659745ad4bb7db06216c862-1784700620-1&width=1920&height=1080&fit=crop&disable=upscale",
+          "snapshotLocation" : {
+            "viewMode" : "panorama",
+            "position" : {
+              "x" : -0.32227057218551636,
+              "y" : -1.1050108671188354,
+              "z" : 1.6208159923553467
+            },
+            "rotation" : {
+              "x" : 4.135580455163948E-18,
+              "y" : 0.7400694791775462,
+              "z" : -0.6725303670386091,
+              "w" : 4.135577022789808E-18
+            },
+            "zoom" : 1.0,
+            "floorVisibility" : [ ],
+            "anchor" : {
+              "id" : "i1u5f9zw855p5b9r2nhwtqfha",
+              "pano" : {
+                "id" : "i1u5f9zw855p5b9r2nhwtqfha",
+                "placement" : "auto"
+              }
+            }
+          }
+        }, {
+          "id" : "cdUZzcAQ2by",
+          "label" : "Staircase",
+          "classification" : "Staircase",
+          "category" : "snapshot",
+          "height" : 4320,
+          "width" : 7680,
+          "created" : "2026-05-27T11:12:32Z",
+          "modified" : "2026-05-27T11:12:38Z",
+          "status" : "available",
+          "filename" : "Staircase.jpg",
+          "format" : "image",
+          "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/cdUZzcAQ2by/cdUZzcAQ2by-Staircase.jpg?t=2-149701962aa1c5437d9ef844d10568ad9aa91713-1784700620-1",
+          "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+          "type" : "photo2D",
+          "origin" : "vision",
+          "validUntil":"2099-01-01T06:10:20Z",
+          "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/cdUZzcAQ2by/cdUZzcAQ2by-Staircase.jpg?t=2-149701962aa1c5437d9ef844d10568ad9aa91713-1784700620-1&width=200&height=140&fit=crop&disable=upscale",
+          "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/cdUZzcAQ2by/cdUZzcAQ2by-Staircase.jpg?t=2-149701962aa1c5437d9ef844d10568ad9aa91713-1784700620-1&width=1920&height=1080&fit=crop&disable=upscale",
+          "snapshotLocation" : {
+            "viewMode" : "panorama",
+            "position" : {
+              "x" : 8.355411529541016,
+              "y" : 3.514512538909912,
+              "z" : 0.23931384086608887
+            },
+            "rotation" : {
+              "x" : 0.6977717809076063,
+              "y" : -0.2501767072639348,
+              "z" : 0.22653398478544418,
+              "w" : -0.6318294899455634
+            },
+            "zoom" : 1.0,
+            "floorVisibility" : [ ],
+            "anchor" : {
+              "id" : "3xw3h6drd5c61cphbfkme068a",
+              "pano" : {
+                "id" : "3xw3h6drd5c61cphbfkme068a",
+                "placement" : "auto"
+              }
+            }
+          }
+        }, {
+          "id" : "cZv1g4qvdGZ",
+          "label" : "Staircase",
+          "classification" : "Staircase",
+          "category" : "snapshot",
+          "height" : 4320,
+          "width" : 7680,
+          "created" : "2026-05-27T11:12:32Z",
+          "modified" : "2026-05-27T11:12:37Z",
+          "status" : "available",
+          "filename" : "Staircase.jpg",
+          "format" : "image",
+          "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/cZv1g4qvdGZ/cZv1g4qvdGZ-Staircase.jpg?t=2-4193eaeccdc4022ea06c53afcaf6432728f2aace-1784700620-1",
+          "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+          "type" : "photo2D",
+          "origin" : "vision",
+          "validUntil":"2099-01-01T06:10:20Z",
+          "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/cZv1g4qvdGZ/cZv1g4qvdGZ-Staircase.jpg?t=2-4193eaeccdc4022ea06c53afcaf6432728f2aace-1784700620-1&width=200&height=140&fit=crop&disable=upscale",
+          "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/cZv1g4qvdGZ/cZv1g4qvdGZ-Staircase.jpg?t=2-4193eaeccdc4022ea06c53afcaf6432728f2aace-1784700620-1&width=1920&height=1080&fit=crop&disable=upscale",
+          "snapshotLocation" : {
+            "viewMode" : "panorama",
+            "position" : {
+              "x" : -4.760191917419434,
+              "y" : 3.7932446002960205,
+              "z" : 0.2850440740585327
+            },
+            "rotation" : {
+              "x" : 0.7330389348087619,
+              "y" : 0.008156238211259503,
+              "z" : -0.007567159373924898,
+              "w" : -0.6800956444305851
+            },
+            "zoom" : 1.0,
+            "floorVisibility" : [ ],
+            "anchor" : {
+              "id" : "fy83euyyfdfe215atnfs94ayb",
+              "pano" : {
+                "id" : "fy83euyyfdfe215atnfs94ayb",
+                "placement" : "auto"
+              }
+            }
+          }
+        }, {
+          "id" : "gRfV5RBY454",
+          "label" : "Staircase",
+          "classification" : "Staircase",
+          "category" : "snapshot",
+          "height" : 4320,
+          "width" : 7680,
+          "created" : "2026-05-27T11:12:32Z",
+          "modified" : "2026-05-27T11:12:37Z",
+          "status" : "available",
+          "filename" : "Staircase.jpg",
+          "format" : "image",
+          "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/gRfV5RBY454/gRfV5RBY454-Staircase.jpg?t=2-c01dfd1cf1267b77f9881bd3d3ba130ad9fe26d5-1784700620-1",
+          "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+          "type" : "photo2D",
+          "origin" : "vision",
+          "validUntil":"2099-01-01T06:10:20Z",
+          "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/gRfV5RBY454/gRfV5RBY454-Staircase.jpg?t=2-c01dfd1cf1267b77f9881bd3d3ba130ad9fe26d5-1784700620-1&width=200&height=140&fit=crop&disable=upscale",
+          "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/gRfV5RBY454/gRfV5RBY454-Staircase.jpg?t=2-c01dfd1cf1267b77f9881bd3d3ba130ad9fe26d5-1784700620-1&width=1920&height=1080&fit=crop&disable=upscale",
+          "snapshotLocation" : {
+            "viewMode" : "panorama",
+            "position" : {
+              "x" : -1.9752051830291748,
+              "y" : 6.263071537017822,
+              "z" : 0.024562835693359375
+            },
+            "rotation" : {
+              "x" : 0.6481549785048493,
+              "y" : -0.34545874981897895,
+              "z" : 0.3191993074997034,
+              "w" : -0.5988866210530766
+            },
+            "zoom" : 1.0,
+            "floorVisibility" : [ ],
+            "anchor" : {
+              "id" : "9c5x824i7uhs78h22mat8wibd",
+              "pano" : {
+                "id" : "9c5x824i7uhs78h22mat8wibd",
+                "placement" : "auto"
+              }
+            }
+          }
+        }, {
+          "id" : "jRG1o1edNaQ",
+          "label" : "Bedroom",
+          "classification" : "Bedroom",
+          "category" : "snapshot",
+          "height" : 4320,
+          "width" : 7680,
+          "created" : "2026-05-27T11:12:32Z",
+          "modified" : "2026-05-27T11:12:40Z",
+          "status" : "available",
+          "filename" : "Bedroom.jpg",
+          "format" : "image",
+          "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/jRG1o1edNaQ/jRG1o1edNaQ-Bedroom.jpg?t=2-b4e83abf52eb9b756a2bfc575015d1e1e0e21f6f-1784700620-1",
+          "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+          "type" : "photo2D",
+          "origin" : "vision",
+          "validUntil":"2099-01-01T06:10:20Z",
+          "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/jRG1o1edNaQ/jRG1o1edNaQ-Bedroom.jpg?t=2-b4e83abf52eb9b756a2bfc575015d1e1e0e21f6f-1784700620-1&width=200&height=140&fit=crop&disable=upscale",
+          "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/jRG1o1edNaQ/jRG1o1edNaQ-Bedroom.jpg?t=2-b4e83abf52eb9b756a2bfc575015d1e1e0e21f6f-1784700620-1&width=1920&height=1080&fit=crop&disable=upscale",
+          "snapshotLocation" : {
+            "viewMode" : "panorama",
+            "position" : {
+              "x" : 2.0906052589416504,
+              "y" : -2.554166793823242,
+              "z" : 4.364670753479004
+            },
+            "rotation" : {
+              "x" : 0.4422474485358649,
+              "y" : 0.6146067490939222,
+              "z" : -0.530207835909627,
+              "w" : -0.3815172279944243
+            },
+            "zoom" : 1.0,
+            "floorVisibility" : [ ],
+            "anchor" : {
+              "id" : "i3hgeyce4ui06dhyabk3ygpzc",
+              "pano" : {
+                "id" : "i3hgeyce4ui06dhyabk3ygpzc",
+                "placement" : "auto"
+              }
+            }
+          }
+        }, {
+          "id" : "jZJ29SUAW8q",
+          "label" : "Balcony",
+          "classification" : "balcony",
+          "category" : "snapshot",
+          "height" : 4320,
+          "width" : 7680,
+          "created" : "2026-05-27T11:12:32Z",
+          "modified" : "2026-05-27T11:12:33Z",
+          "status" : "available",
+          "filename" : "Balcony.jpg",
+          "format" : "image",
+          "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/jZJ29SUAW8q/jZJ29SUAW8q-Balcony.jpg?t=2-240c5f18c6096739de7c9227aed203f07df9f96d-1784700620-1",
+          "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+          "type" : "photo2D",
+          "origin" : "vision",
+          "validUntil":"2099-01-01T06:10:20Z",
+          "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/jZJ29SUAW8q/jZJ29SUAW8q-Balcony.jpg?t=2-240c5f18c6096739de7c9227aed203f07df9f96d-1784700620-1&width=200&height=140&fit=crop&disable=upscale",
+          "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/jZJ29SUAW8q/jZJ29SUAW8q-Balcony.jpg?t=2-240c5f18c6096739de7c9227aed203f07df9f96d-1784700620-1&width=1920&height=1080&fit=crop&disable=upscale",
+          "snapshotLocation" : {
+            "viewMode" : "panorama",
+            "position" : {
+              "x" : 13.977096557617188,
+              "y" : -1.108195424079895,
+              "z" : -0.7425304055213928
+            },
+            "rotation" : {
+              "x" : 0.5752534561691672,
+              "y" : -0.4481476775052117,
+              "z" : 0.42053655511151844,
+              "w" : -0.5398111827374911
+            },
+            "zoom" : 1.0,
+            "floorVisibility" : [ ],
+            "anchor" : {
+              "id" : "n0ymumn8189c7x7earh6eibwc",
+              "pano" : {
+                "id" : "n0ymumn8189c7x7earh6eibwc",
+                "placement" : "auto"
+              }
+            }
+          }
+        }, {
+          "id" : "Dx18nzCyft6",
+          "label" : "Bedroom",
+          "classification" : "Bedroom",
+          "category" : "snapshot",
+          "height" : 4320,
+          "width" : 7680,
+          "created" : "2026-05-27T11:12:32Z",
+          "modified" : "2026-05-27T11:12:40Z",
+          "status" : "available",
+          "filename" : "Bedroom.jpg",
+          "format" : "image",
+          "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/Dx18nzCyft6/Dx18nzCyft6-Bedroom.jpg?t=2-e5b53a72502a6e756b2f87c0639168c19f09e4ba-1784700620-1",
+          "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+          "type" : "photo2D",
+          "origin" : "vision",
+          "validUntil":"2099-01-01T06:10:20Z",
+          "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/Dx18nzCyft6/Dx18nzCyft6-Bedroom.jpg?t=2-e5b53a72502a6e756b2f87c0639168c19f09e4ba-1784700620-1&width=200&height=140&fit=crop&disable=upscale",
+          "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/Dx18nzCyft6/Dx18nzCyft6-Bedroom.jpg?t=2-e5b53a72502a6e756b2f87c0639168c19f09e4ba-1784700620-1&width=1920&height=1080&fit=crop&disable=upscale",
+          "snapshotLocation" : {
+            "viewMode" : "panorama",
+            "position" : {
+              "x" : -0.861476480960846,
+              "y" : 5.050630569458008,
+              "z" : 1.645521879196167
+            },
+            "rotation" : {
+              "x" : -0.29872653367187263,
+              "y" : 0.6803431472744113,
+              "z" : -0.6127817824481021,
+              "w" : 0.26906156780983703
+            },
+            "zoom" : 1.0,
+            "floorVisibility" : [ ],
+            "anchor" : {
+              "id" : "fb52eypbzibxirz99yfnymb5a",
+              "pano" : {
+                "id" : "fb52eypbzibxirz99yfnymb5a",
+                "placement" : "auto"
+              }
+            }
+          }
+        }, {
+          "id" : "Kpvi5aKgfYV",
+          "label" : "Bathroom",
+          "classification" : "Bathroom",
+          "category" : "snapshot",
+          "height" : 4320,
+          "width" : 7680,
+          "created" : "2026-05-27T11:12:32Z",
+          "modified" : "2026-05-27T11:12:41Z",
+          "status" : "available",
+          "filename" : "Bathroom.jpg",
+          "format" : "image",
+          "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/Kpvi5aKgfYV/Kpvi5aKgfYV-Bathroom.jpg?t=2-c4055e84d8bf71b47cb11a683a16a9b11b4644dd-1784700620-1",
+          "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+          "type" : "photo2D",
+          "origin" : "vision",
+          "validUntil":"2099-01-01T06:10:20Z",
+          "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/Kpvi5aKgfYV/Kpvi5aKgfYV-Bathroom.jpg?t=2-c4055e84d8bf71b47cb11a683a16a9b11b4644dd-1784700620-1&width=200&height=140&fit=crop&disable=upscale",
+          "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/Kpvi5aKgfYV/Kpvi5aKgfYV-Bathroom.jpg?t=2-c4055e84d8bf71b47cb11a683a16a9b11b4644dd-1784700620-1&width=1920&height=1080&fit=crop&disable=upscale",
+          "snapshotLocation" : {
+            "viewMode" : "panorama",
+            "position" : {
+              "x" : 3.144702434539795,
+              "y" : 5.117000579833984,
+              "z" : 1.6328368186950684
+            },
+            "rotation" : {
+              "x" : 1.065748391021163E-17,
+              "y" : 0.7887560466498316,
+              "z" : -0.6147062827998211,
+              "w" : 1.0657474651883695E-17
+            },
+            "zoom" : 1.0,
+            "floorVisibility" : [ ],
+            "anchor" : {
+              "id" : "ez981ny4di22qu87brf9uxtfb",
+              "pano" : {
+                "id" : "ez981ny4di22qu87brf9uxtfb",
+                "placement" : "auto"
+              }
+            }
+          }
+        }, {
+          "id" : "LRYbA2AGNVZ",
+          "label" : "Garage",
+          "classification" : "Garage",
+          "category" : "snapshot",
+          "height" : 4320,
+          "width" : 7680,
+          "created" : "2026-05-27T11:12:32Z",
+          "modified" : "2026-05-27T11:12:35Z",
+          "status" : "available",
+          "filename" : "Garage.jpg",
+          "format" : "image",
+          "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/LRYbA2AGNVZ/LRYbA2AGNVZ-Garage.jpg?t=2-dcd129d1454424921e296a8d186e03edd7d94990-1784700620-1",
+          "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+          "type" : "photo2D",
+          "origin" : "vision",
+          "validUntil":"2099-01-01T06:10:20Z",
+          "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/LRYbA2AGNVZ/LRYbA2AGNVZ-Garage.jpg?t=2-dcd129d1454424921e296a8d186e03edd7d94990-1784700620-1&width=200&height=140&fit=crop&disable=upscale",
+          "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/LRYbA2AGNVZ/LRYbA2AGNVZ-Garage.jpg?t=2-dcd129d1454424921e296a8d186e03edd7d94990-1784700620-1&width=1920&height=1080&fit=crop&disable=upscale",
+          "snapshotLocation" : {
+            "viewMode" : "panorama",
+            "position" : {
+              "x" : -13.466837882995605,
+              "y" : -6.702030181884766,
+              "z" : 0.6259332895278931
+            },
+            "rotation" : {
+              "x" : -0.29137133905217144,
+              "y" : 0.669804398715764,
+              "z" : -0.626290624132122,
+              "w" : 0.27244242797416757
+            },
+            "zoom" : 1.0,
+            "floorVisibility" : [ ],
+            "anchor" : {
+              "id" : "kgzf8hzemsn32qpq30ss6w2uc",
+              "pano" : {
+                "id" : "kgzf8hzemsn32qpq30ss6w2uc",
+                "placement" : "auto"
+              }
+            }
+          }
+        }, {
+          "id" : "SNc2BmbpMrU",
+          "label" : "Living Room",
+          "classification" : "Living Room",
+          "category" : "snapshot",
+          "height" : 4320,
+          "width" : 7680,
+          "created" : "2026-05-27T11:12:32Z",
+          "modified" : "2026-05-27T11:12:43Z",
+          "status" : "available",
+          "filename" : "Living-Room.jpg",
+          "format" : "image",
+          "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/SNc2BmbpMrU/SNc2BmbpMrU-Living_Room.jpg?t=2-8d23852c4e40022ccd93db7862c1c562f4810517-1784700620-1",
+          "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+          "type" : "photo2D",
+          "origin" : "vision",
+          "validUntil":"2099-01-01T06:10:20Z",
+          "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/SNc2BmbpMrU/SNc2BmbpMrU-Living_Room.jpg?t=2-8d23852c4e40022ccd93db7862c1c562f4810517-1784700620-1&width=200&height=140&fit=crop&disable=upscale",
+          "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/SNc2BmbpMrU/SNc2BmbpMrU-Living_Room.jpg?t=2-8d23852c4e40022ccd93db7862c1c562f4810517-1784700620-1&width=1920&height=1080&fit=crop&disable=upscale",
+          "snapshotLocation" : {
+            "viewMode" : "panorama",
+            "position" : {
+              "x" : 7.153966903686523,
+              "y" : -3.631577968597412,
+              "z" : 1.591521978378296
+            },
+            "rotation" : {
+              "x" : 0.4716051230267009,
+              "y" : 0.5765657791830128,
+              "z" : -0.5164442307935424,
+              "w" : -0.42242845001443396
+            },
+            "zoom" : 1.0,
+            "floorVisibility" : [ ],
+            "anchor" : {
+              "id" : "b4mqy8i4r9u0uie8835h5tpgb",
+              "pano" : {
+                "id" : "b4mqy8i4r9u0uie8835h5tpgb",
+                "placement" : "auto"
+              }
+            }
+          }
+        }, {
+          "id" : "4V4RpAWdusW",
+          "label" : "Bathroom",
+          "classification" : "Bathroom",
+          "category" : "snapshot",
+          "height" : 4320,
+          "width" : 7680,
+          "created" : "2026-05-27T11:12:32Z",
+          "modified" : "2026-05-27T11:12:41Z",
+          "status" : "available",
+          "filename" : "Bathroom.jpg",
+          "format" : "image",
+          "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/4V4RpAWdusW/4V4RpAWdusW-Bathroom.jpg?t=2-7a1f574565703f99eed33969152f67e0ff34a75b-1784700620-1",
+          "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+          "type" : "photo2D",
+          "origin" : "vision",
+          "validUntil":"2099-01-01T06:10:20Z",
+          "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/4V4RpAWdusW/4V4RpAWdusW-Bathroom.jpg?t=2-7a1f574565703f99eed33969152f67e0ff34a75b-1784700620-1&width=200&height=140&fit=crop&disable=upscale",
+          "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/4V4RpAWdusW/4V4RpAWdusW-Bathroom.jpg?t=2-7a1f574565703f99eed33969152f67e0ff34a75b-1784700620-1&width=1920&height=1080&fit=crop&disable=upscale",
+          "snapshotLocation" : {
+            "viewMode" : "panorama",
+            "position" : {
+              "x" : 4.708634853363037,
+              "y" : -3.516826629638672,
+              "z" : 4.383785724639893
+            },
+            "rotation" : {
+              "x" : 0.6516016891183909,
+              "y" : -0.4525757237135017,
+              "z" : 0.3472735428383695,
+              "w" : -0.49999152564725335
+            },
+            "zoom" : 1.0,
+            "floorVisibility" : [ ],
+            "anchor" : {
+              "id" : "ye5k4abhge52tbmrnzugium8d",
+              "pano" : {
+                "id" : "ye5k4abhge52tbmrnzugium8d",
+                "placement" : "auto"
+              }
+            }
+          }
+        }, {
+          "id" : "6VudqZTQ2u4",
+          "label" : "Staircase",
+          "classification" : "Staircase",
+          "category" : "snapshot",
+          "height" : 4320,
+          "width" : 7680,
+          "created" : "2026-05-27T11:12:32Z",
+          "modified" : "2026-05-27T11:12:39Z",
+          "status" : "available",
+          "filename" : "Staircase.jpg",
+          "format" : "image",
+          "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/6VudqZTQ2u4/6VudqZTQ2u4-Staircase.jpg?t=2-dc50273e4582a584d981d42882b66811d8fee5e9-1784700620-1",
+          "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+          "type" : "photo2D",
+          "origin" : "vision",
+          "validUntil":"2099-01-01T06:10:20Z",
+          "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/6VudqZTQ2u4/6VudqZTQ2u4-Staircase.jpg?t=2-dc50273e4582a584d981d42882b66811d8fee5e9-1784700620-1&width=200&height=140&fit=crop&disable=upscale",
+          "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/6VudqZTQ2u4/6VudqZTQ2u4-Staircase.jpg?t=2-dc50273e4582a584d981d42882b66811d8fee5e9-1784700620-1&width=1920&height=1080&fit=crop&disable=upscale",
+          "snapshotLocation" : {
+            "viewMode" : "panorama",
+            "position" : {
+              "x" : 18.874500274658203,
+              "y" : 4.335540771484375,
+              "z" : -0.9772589206695557
+            },
+            "rotation" : {
+              "x" : 0.6911556845918495,
+              "y" : 0.2558271499554678,
+              "z" : -0.23462753079186777,
+              "w" : -0.6338819261528305
+            },
+            "zoom" : 1.0,
+            "floorVisibility" : [ ],
+            "anchor" : {
+              "id" : "ai8rie1e7219zxiif87g8z8hd",
+              "pano" : {
+                "id" : "ai8rie1e7219zxiif87g8z8hd",
+                "placement" : "auto"
+              }
+            }
+          }
+        }, {
+          "id" : "9h4u9ixMFZS",
+          "label" : "Kitchen",
+          "classification" : "Kitchen",
+          "category" : "snapshot",
+          "height" : 4320,
+          "width" : 7680,
+          "created" : "2026-05-27T11:12:32Z",
+          "modified" : "2026-05-27T11:12:42Z",
+          "status" : "available",
+          "filename" : "Kitchen.jpg",
+          "format" : "image",
+          "url" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/9h4u9ixMFZS/9h4u9ixMFZS-Kitchen.jpg?t=2-ecf5eeb894bd43b72d5a96e7e640707aba4f1cbb-1784700620-1",
+          "resolutions" : [ "icon", "thumbnail", "preview", "web", "presentation", "original" ],
+          "type" : "photo2D",
+          "origin" : "vision",
+          "validUntil":"2099-01-01T06:10:20Z",
+          "thumbnailUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/9h4u9ixMFZS/9h4u9ixMFZS-Kitchen.jpg?t=2-ecf5eeb894bd43b72d5a96e7e640707aba4f1cbb-1784700620-1&width=200&height=140&fit=crop&disable=upscale",
+          "presentationUrl" : "https://cdn-2.matterport.com/apifs/models/HomeTour001/images/9h4u9ixMFZS/9h4u9ixMFZS-Kitchen.jpg?t=2-ecf5eeb894bd43b72d5a96e7e640707aba4f1cbb-1784700620-1&width=1920&height=1080&fit=crop&disable=upscale",
+          "snapshotLocation" : {
+            "viewMode" : "panorama",
+            "position" : {
+              "x" : 7.395489692687988,
+              "y" : 0.28388354182243347,
+              "z" : 1.6032264232635498
+            },
+            "rotation" : {
+              "x" : 0.4715079027119073,
+              "y" : 0.5817562964344142,
+              "z" : -0.5148769716081883,
+              "w" : -0.4173028292378466
+            },
+            "zoom" : 1.0,
+            "floorVisibility" : [ ],
+            "anchor" : {
+              "id" : "6g6qz3itpz8sah9qqaanwcbwa",
+              "pano" : {
+                "id" : "6g6qz3itpz8sah9qqaanwcbwa",
+                "placement" : "auto"
+              }
+            }
+          }
+        } ]
+      },
+      "defurnishedViews" : [ ]
+    }
+  }
+}
